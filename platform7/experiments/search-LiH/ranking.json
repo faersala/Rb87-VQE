@@ -1,0 +1,374 @@
+[
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "canonical"
+      },
+      "hw": {
+        "profile": "nominal"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9555784375848445,
+    "mae": 2.4730328651655142,
+    "ready": 0.8377206972242608,
+    "score": 4.442156241515549,
+    "tag": "d00",
+    "time_s": 7393811.388008826
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "nominal"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9554405224179197,
+    "mae": 2.766416721460274,
+    "ready": 0.8377206972242608,
+    "score": 4.455947758208034,
+    "tag": "d01",
+    "time_s": 7396382.252713769
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "canonical"
+      },
+      "hw": {
+        "profile": "quiet"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9468680885006548,
+    "mae": 4.032899436249515,
+    "ready": 0.852408794773039,
+    "score": 5.313191149934515,
+    "tag": "d02",
+    "time_s": 7303485.84216389
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "quiet"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.946618554055809,
+    "mae": 3.973019467316874,
+    "ready": 0.852408794773039,
+    "score": 5.338144594419103,
+    "tag": "d03",
+    "time_s": 7304659.166156615
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "canonical"
+      },
+      "hw": {
+        "profile": "fast"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9624220238826513,
+    "mae": 2.126636633879997,
+    "ready": 0.7177888506848278,
+    "score": 3.75779761173487,
+    "tag": "d04",
+    "time_s": 8613654.977058414
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "fast"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.962401534275625,
+    "mae": 2.4510314246253273,
+    "ready": 0.7177888506848278,
+    "score": 3.7598465724374974,
+    "tag": "d05",
+    "time_s": 8613516.851719704
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "canonical"
+      },
+      "hw": {
+        "profile": "compact"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9335866407660285,
+    "mae": 3.306961947410869,
+    "ready": 0.7177888506848278,
+    "score": 6.641335923397151,
+    "tag": "d06",
+    "time_s": 8615137.431419373
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "compact"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9337140084485057,
+    "mae": 3.2588779722519945,
+    "ready": 0.7177888506848278,
+    "score": 6.628599155149428,
+    "tag": "d07",
+    "time_s": 8615983.735641427
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "fast"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": false,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9377844413362333,
+    "mae": 5.03163325489453,
+    "ready": 0.7177888506848278,
+    "score": 6.221555866376671,
+    "tag": "d08",
+    "time_s": 8615032.44370793
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "fast"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 6,
+        "train": 1000000
+      }
+    },
+    "f": 0.9623646575397096,
+    "mae": 2.2774469713507273,
+    "ready": 0.7177888506848278,
+    "score": 3.7635342460290433,
+    "tag": "d09",
+    "time_s": 10770932.784789504
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "compact"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": false,
+        "sweeps": 3,
+        "train": 600000
+      }
+    },
+    "f": 0.9097669251003685,
+    "mae": 6.2316289705456995,
+    "ready": 0.7177888506848278,
+    "score": 9.02330748996315,
+    "tag": "d10",
+    "time_s": 8614478.101833772
+  },
+  {
+    "config": {
+      "chem": {
+        "active": null,
+        "mapping": "jw",
+        "orbitals": "mp2"
+      },
+      "hw": {
+        "profile": "compact"
+      },
+      "method": {
+        "allocation": "weighted",
+        "ansatz": "pair",
+        "exact": false,
+        "final": 1000000,
+        "grouped": true,
+        "ideal": false,
+        "mode": "detect",
+        "optimizer": "rotosolve",
+        "orbitals": true,
+        "sweeps": 6,
+        "train": 1000000
+      }
+    },
+    "f": 0.9334687848933807,
+    "mae": 3.505445965494758,
+    "ready": 0.7177888506848278,
+    "score": 6.65312151066193,
+    "tag": "d11",
+    "time_s": 10767879.546181984
+  }
+]

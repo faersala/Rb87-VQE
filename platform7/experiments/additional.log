@@ -1,0 +1,14 @@
+Fresh comparison against re-executed archives after full1
+search-H2 48 archives identical excluding wall clocks
+H2 36 archives identical excluding wall clocks
+search-LiH 69 archives identical excluding wall clocks
+LiH 36 archives identical excluding wall clocks
+controls-H2 144 archives identical excluding wall clocks
+controls-LiH 148 archives identical excluding wall clocks
+short 31 archives identical excluding wall clocks
+bounds.json matched
+scale.json matched
+basis.json matched
+4 SVG files matched
+platform7/experiments/H2 32 ledgers and projected measurements verified
+platform7/experiments/LiH 32 ledgers and projected measurements verified

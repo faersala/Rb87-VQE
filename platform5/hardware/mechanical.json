@@ -1,0 +1,23 @@
+{
+  "version": "Rb1.0-layout",
+  "units": "mm",
+  "species": "87Rb",
+  "wd_mm": 16, "clear_mm": 30, "half_gap_mm": 9, "glass_mm": 2,
+  "cell_inner_mm": 36, "field_mm": 0.2, "na": 0.65, "glass_index": 1.46,
+  "bias_radius_mm": 65, "bias_separation_mm": 65, "bias_turns": 40,
+  "mot_radius_mm": 90, "mot_separation_mm": 90, "mot_turns": 50,
+  "bias_winding_mm": 10, "mot_winding_mm": 12, "horizontal_mot_diameter_mm": 14,
+  "table_mm": [1800,1200,120], "table_z_mm": -300, "side_table_mm": [1400,1000,120],
+  "side_table_x_mm": 1700,
+  "objective_od_mm": 42, "objective_length_mm": 50,
+  "pump": {"axis_deg":45, "corner_outer_radius_mm":20, "wall_mm":2,
+           "neck_id_mm":12, "neck_total_mm":6, "flare_length_mm":14,
+           "bore_mm":36, "straight_mm":50, "side_inlet_radius_mm":65},
+  "ports_z_mm": {"420": -110, "1015": 110, "852": -165, "pickup":[-222,222], "mot":[-265,265]},
+  "raman": {"shared_port":"+Z MOT", "wavelength_nm":796.14, "crossing_rad":0.01,
+            "entry_radius_mm":0.7, "entry_offset_mm":1.1, "polarizations":["x","y"],
+            "mode":"time division, upper 780 fold withdrawn, 1015 dichroic transmits at 796.14"},
+  "sources": ["780 MOT and readout", "795 grey molasses", "796.14 Raman pair", "852 traps", "420 gate", "1015 gate"],
+  "wavelength_unit":"nm",
+  "scope": "Engineering envelopes, not production drawings. Effective entrance pupil at wd_mm from atoms. Nominal FOV diameter field_mm. Geometry without measured manufacturing tolerances."
+}

@@ -1,0 +1,2185 @@
+{
+  "ablations": {
+    "cz": {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9935987777442725,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "ablate": "cz"
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9727367320330998,
+      "survival": 0.9824391590727377
+    },
+    "init": {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9910670909228559,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "ablate": "init"
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9636387758945314,
+      "survival": 0.9757366307603269
+    },
+    "loading": {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9910664604608534,
+      "launch": 1.0,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 1.0,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 1.0,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "ablate": "loading"
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9654862809699949,
+      "survival": 0.9741892390557102
+    },
+    "motion": {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9943017192490933,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "ablate": "motion"
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9659574247269438,
+      "survival": 0.9749025180515214
+    },
+    "raman": {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9941653396233995,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "ablate": "raman"
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9787199832999658,
+      "survival": 0.9879187663770796
+    }
+  },
+  "calibration": {
+    "ablate": "",
+    "atoms": 14,
+    "backaction": 0.0,
+    "camera_mode": "ultra_quiet",
+    "clearance_ms": 55,
+    "collection": 0.04097197213143222,
+    "collision_scale": 1.0,
+    "cz_noise": 1.0,
+    "declared": 0.7203077791637978,
+    "depth_k": 0.0004992105419552244,
+    "echo_t2_s": 1.0,
+    "empty_bright": 0.0007959415208220765,
+    "exposure_s": 0.00020999999999999998,
+    "false_negative": 0.016429754025400492,
+    "false_positive": 0.0008188349600699086,
+    "fault": "local",
+    "halo": 6.137729357562183e-05,
+    "layout": {
+      "blue": 5,
+      "edges": {
+        "0,1": {
+          "bound_um": 8,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            -16,
+            0.0
+          ],
+          "distance_um": 7.135,
+          "duration_s": 0.00010999999999999999,
+          "heating_k": 2.1902109618043572e-07,
+          "min_clearance_um": 16.0
+        },
+        "0,2": {
+          "bound_um": 8,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            0.0
+          ],
+          "distance_um": 7.135,
+          "duration_s": 0.00010999999999999999,
+          "heating_k": 2.1902109618043572e-07,
+          "min_clearance_um": 16.0
+        },
+        "0,3": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "0,4": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            -32,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "0,5": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            16,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "1,2": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "1,3": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "1,4": {
+          "bound_um": 8,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            -32,
+            0.0
+          ],
+          "distance_um": 7.135,
+          "duration_s": 0.00010999999999999999,
+          "heating_k": 2.1902109618043572e-07,
+          "min_clearance_um": 16.0
+        },
+        "1,5": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 48.120143651074024,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 9.31003039493214
+        },
+        "2,3": {
+          "bound_um": 8,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            16,
+            0.0
+          ],
+          "distance_um": 7.135,
+          "duration_s": 0.00010999999999999999,
+          "heating_k": 2.1902109618043572e-07,
+          "min_clearance_um": 16.0
+        },
+        "2,4": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            -16,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "2,5": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            32,
+            -28.0
+          ],
+          "distance_um": 36.32118149234686,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 12.334400523132677
+        },
+        "3,4": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 48.120143651074024,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 9.31003039493214
+        },
+        "3,5": {
+          "bound_um": 8,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            32,
+            0.0
+          ],
+          "distance_um": 7.135,
+          "duration_s": 0.00010999999999999999,
+          "heating_k": 2.1902109618043572e-07,
+          "min_clearance_um": 16.0
+        },
+        "4,5": {
+          "bound_um": 60,
+          "capture": 0.9999694842844065,
+          "center_um": [
+            0,
+            -28.0
+          ],
+          "distance_um": 48.120143651074024,
+          "duration_s": 0.00039999999999999996,
+          "heating_k": 2.7796022764622007e-10,
+          "min_clearance_um": 9.31003039493214
+        }
+      },
+      "field_um": 106.85036265731624,
+      "gate_cards": 12,
+      "gate_centers_um": [
+        [
+          -32,
+          -28.0
+        ],
+        [
+          -32,
+          0.0
+        ],
+        [
+          -16,
+          -28.0
+        ],
+        [
+          -16,
+          0.0
+        ],
+        [
+          0,
+          -28.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          16,
+          -28.0
+        ],
+        [
+          16,
+          0.0
+        ],
+        [
+          32,
+          -28.0
+        ],
+        [
+          32,
+          0.0
+        ]
+      ],
+      "home_x_um": [
+        -8.0,
+        -24.0,
+        8.0,
+        24.0,
+        -40.0,
+        40.0
+      ],
+      "load_x_um": [
+        -45.5,
+        -38.5,
+        -31.5,
+        -24.5,
+        -17.5,
+        -10.5,
+        -3.5,
+        3.5,
+        10.5,
+        17.5,
+        24.5,
+        31.5,
+        38.5,
+        45.5
+      ],
+      "mover_cards": 24,
+      "power_w": {
+        "blue": 0.08333333333333334,
+        "cooling": 0.2,
+        "gm": 0.2,
+        "ir": 4.353741496598639,
+        "raman": 2.0,
+        "tweezers": 0.34688246493471225
+      },
+      "rf_dc_w": 1357.44,
+      "sort": {
+        "bound_um": 60,
+        "capture": 0.9999694842844065,
+        "distance_um": 50.5,
+        "duration_s": 0.00039999999999999996,
+        "heating_k": 2.7796022764622007e-10
+      },
+      "sync_groups": 5,
+      "trap_channels": 48
+    },
+    "lifetime_s": 10.799954001495594,
+    "load_halo": 0.0009335932425362945,
+    "load_s": 0.7720986999999999,
+    "local": {
+      "background": 80,
+      "bias": 0.00137,
+      "controller": 0.0013104,
+      "cycles": 40,
+      "d1": 5750000,
+      "d2": 6066600,
+      "detector_count": 2,
+      "detuning": 550000000000.0,
+      "dls_hz": 1800,
+      "doppler_angle": 0.01,
+      "excited": 266650000,
+      "exposure": 0.00020999999999999998,
+      "field_rms": 2e-07,
+      "fractional_rabi": 0.015,
+      "hfs": 6834682611,
+      "lambda2": 7.80241209686e-07,
+      "mass": 1.443160895e-25,
+      "na": 0.6,
+      "noise": 0.3,
+      "phase": 0.002,
+      "pixels": 9,
+      "probe_hz": -2000000.0,
+      "probe_sat": 0.14,
+      "pump": 6e-06,
+      "pump_sat": 0.25,
+      "qe": 0.47,
+      "quadratic": 57515000000.0,
+      "rabi": 1000000.0,
+      "raman_m": 7.9614e-07,
+      "roi_radius": 8.462843753216345e-07,
+      "selective": 125000,
+      "transmission": 0.52,
+      "trials": 16384,
+      "windows": 16
+    },
+    "local_spots": true,
+    "move_in_s": 0.0,
+    "move_out_s": 0.0,
+    "multi_occupancy": 2.2328064331433346e-10,
+    "noise": 1.0,
+    "nqubits": 6,
+    "photons": 355.84910628596975,
+    "presence_bright": 0.7103358761757053,
+    "presence_false": 2.4386763527110847e-05,
+    "presence_loss": 2.288783435311351e-05,
+    "presence_s": 0.0046987,
+    "presence_threshold": 6,
+    "presence_us": 110,
+    "pressure_scale": 1.0,
+    "profile": "fast",
+    "qe_scale": 1.0,
+    "read_escape": 0.008048888414178251,
+    "read_s": 0.0018003999999999997,
+    "read_spacing_m": 1.6e-05,
+    "read_survival": 1.0,
+    "read_threshold": 5,
+    "read_us": 210,
+    "ready": 0.7177888506848278,
+    "recool_ms": 3,
+    "reset_s": 0.002,
+    "residual_collisions": 3.163079769637852e-05,
+    "residual_crossings_hz": 0.0021519452534155075,
+    "resonant_hits": 0.08395383865948086,
+    "rise_s": 9.000000000000001e-09,
+    "scatter_hz": 13.284217409278781,
+    "simple_echo": false,
+    "single_occupancy": 0.663841716644573,
+    "site_declared": 0.47155878547054614,
+    "site_ready": 0.47131538050615224,
+    "spacing_m": 1.73e-06,
+    "stray": 1e-06,
+    "temperature_k": 1.3186989585034302e-05,
+    "wait_s": 0.0
+  },
+  "coefficients_sha256": {
+    "atoms/Rb87.json": "fac2c6e95c8049d6a4a731313596b2609345b5c326d83d7092a0fe71b16c5eb1",
+    "hardware/R1.json": "2a498b09e1a674a78d847c1694745d8a49cd0c6711202f98b18e599ff6a6410a",
+    "hardware/commercial/__init__.py": "f7596899d06144b4f7d527b2a6d47b15856fec0bc27abc9e878176af217ca9ee",
+    "hardware/commercial/catalog.json": "c9c845b6cbb8686321718a3a106a3317cd380bee3885b639eb9bda4f42532c40",
+    "hardware/commercial/sources.json": "3006b06f36275d232a1c51cd760937c16d0a295d956b45d3b09e8db6bab847ba",
+    "hardware/d9_211/spec/specs.json": "dbb89236d04e965b5bec229a8d53ce1faa6e2986367846d5db83aca3c99cd6a2",
+    "hardware/limits.py": "6dcb882e496fd5283f71d35ae2c3df0d453991935ef2eec1185cca214049ca22",
+    "hardware/mechanical.json": "7f326d4786f81ed301e8d394a8f1091cda70aa45de47e583f3ef212b452f7bb9",
+    "hardware/optics.csv": "c7855b5bc37e701378139b3a1bef4e2f0f59af5734ec15b54c5e9e7eb84ff8f5",
+    "physics/cooling.py": "d24ba7b6ff88bb27aa678cee1436d6090542a8e89d0874cfbbc5df117b34e456",
+    "physics/local.py": "1db318d5d8e6ceeb0857d2b4e977a00dda90a939e2585039f64c42b91d6918bb",
+    "physics/transport.py": "557b0b1a83a4644df6da66ac88015a89d108876922da422668d843c9c28bf17a",
+    "protocols/batch.json": "a639b83fd4c0d14f16297bc3ab6b1adcd5480d4ee824f3bcdca280e110cc7b31",
+    "protocols/pulse.py": "1fce6b9d41e71a9d68ac79219bafc562dc41b9a7d854f25184fde28eaf82bbcb",
+    "protocols/settings.py": "609ca685d9d887af2f88f043a05c7dcba891c5bce55b4d0dd159a30badc36c7f"
+  },
+  "cz_check": {
+    "after": {
+      "fidelity": 0.9973251573918281,
+      "mean_survival": 0.9981317198307832,
+      "population_retained": [
+        0.9995210611290246,
+        0.9984880751122983,
+        0.9985024290306795,
+        0.9960153140511304
+      ],
+      "residual_phase_rad": [
+        0.0,
+        -0.0001938804300839585,
+        0.0016738388023416636,
+        -0.06140308563071492
+      ]
+    },
+    "before": {
+      "fidelity": 0.9976857836466371,
+      "mean_survival": 0.9981317198307832,
+      "population_retained": [
+        0.9995210611290246,
+        0.9984880751122983,
+        0.9985024290306795,
+        0.9960153140511304
+      ],
+      "residual_phase_rad": [
+        0.0,
+        0.024349812176086297,
+        0.026217531408511914,
+        -0.012315700418374417
+      ]
+    },
+    "draws": 512,
+    "phase_rad": -0.024543692606170252,
+    "seed": 720711
+  },
+  "motion_sha256": "2b0e71deb5bf44653f2df7ddd7a19fce14eaaa460210c9d9e0873f7321af8235",
+  "profiles": [
+    {
+      "angles": [
+        0.31
+      ],
+      "conditional_projection": 0.9957402394599375,
+      "launch": 0.9976673304153719,
+      "operating_point": {
+        "atoms": 10,
+        "declared": 0.777500038973051,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.01642825179201853,
+        "false_positive": 0.0008185544173916668,
+        "halo": 5.73563434799329e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009276717103000924,
+        "load_s": 0.7720986999999999,
+        "nqubits": 4,
+        "presence_false": 2.4374122500534535e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.775686388308079,
+        "recool_ms": 3,
+        "resonant_hits": 0.0723432013980633,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 3,
+        "depth": 19,
+        "echo": 24,
+        "moves": 12,
+        "pulses": 168,
+        "seconds": 0.0012495240000000001,
+        "single": 40
+      },
+      "score": 0.9816144343306874,
+      "survival": 0.9881187193890061
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9910664604608534,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9621099577766926,
+      "survival": 0.9741892390557102
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27,
+        0.1
+      ],
+      "conditional_projection": 0.9884958640072132,
+      "launch": 0.9952515171917649,
+      "operating_point": {
+        "atoms": 18,
+        "declared": 0.6776146749450821,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.01643047625387282,
+        "false_positive": 0.0008189243139320156,
+        "halo": 6.265197528513323e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009359562889051261,
+        "load_s": 0.7722186999999999,
+        "nqubits": 8,
+        "presence_false": 2.4391809335737816e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.6743970424921296,
+        "recool_ms": 3,
+        "resonant_hits": 0.08953587580439316,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3188031722327933e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076181,
+        "cz": {
+          "fidelity": 0.9973512325199814,
+          "mean_survival": 0.9981377785406149,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875047663703,
+            0.9985029483834461,
+            0.9960394906598904
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0012076925807730202,
+            0.0005278365292871751,
+            -0.0602672277775663
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.3764243511418521e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148560442,
+            "survival": 0.9998358728604927
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329283075,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510312059,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 9,
+        "depth": 49,
+        "echo": 144,
+        "moves": 36,
+        "pulses": 820,
+        "seconds": 0.004344055199999999,
+        "single": 180
+      },
+      "score": 0.9411403372015734,
+      "survival": 0.9566359177705233
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9889601846037345,
+      "launch": 0.9927199661790995,
+      "operating_point": {
+        "atoms": 12,
+        "declared": 0.8438640560927537,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.044488738782111785,
+        "false_positive": 2.207187460541777e-05,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.000931394227206769,
+        "load_s": 0.7740986999999999,
+        "nqubits": 6,
+        "presence_false": 0.00038612342289631404,
+        "presence_loss": 0.0002517661778842486,
+        "presence_threshold": 5,
+        "presence_us": 130,
+        "profile": "nominal",
+        "read_escape": 0.00482933304850695,
+        "read_s": 0.0017664999999999998,
+        "read_threshold": 7,
+        "read_us": 195,
+        "ready": 0.8377206972242608,
+        "recool_ms": 5,
+        "resonant_hits": 0.07795713589808939,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.2246469290341175e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076216,
+        "cz": {
+          "fidelity": 0.9977211992702995,
+          "mean_survival": 0.9981463629862273,
+          "population_retained": [
+            0.9995211703527528,
+            0.998499170238911,
+            0.9985136155091514,
+            0.9960514958440939
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.025775297569494062,
+            0.02511907729670156,
+            -0.01160859394209688
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.2822681079431763e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256306828645,
+            "survival": 0.9998358728604927
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872372453462,
+            "survival": 0.9999835860734492
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868596810523,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0054067928,
+        "single": 98
+      },
+      "score": 0.9552339447230088,
+      "survival": 0.9729806040052059
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9523964263260405,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016726415055186156,
+        "false_positive": 0.000717885478882304,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "compact",
+        "read_escape": 0.00482933304850695,
+        "read_s": 0.0017664999999999998,
+        "read_threshold": 5,
+        "read_us": 195,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.07795713589808939,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 146,
+        "seconds": 0.0030618232,
+        "single": 98
+      },
+      "score": 0.9333538972078019,
+      "survival": 0.983444793727647
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9858674689285991,
+      "launch": 0.9910960115565285,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.8600668197971073,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.021118918858268342,
+        "false_positive": 0.0001288181330544521,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7790986999999999,
+        "nqubits": 6,
+        "presence_false": 3.129091874520426e-05,
+        "presence_loss": 0.00022124906541343058,
+        "presence_threshold": 6,
+        "presence_us": 125,
+        "profile": "quiet",
+        "read_escape": 0.010886979873964326,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 6,
+        "read_us": 225,
+        "ready": 0.852408794773039,
+        "recool_ms": 10,
+        "resonant_hits": 0.08995054142087237,
+        "rise_s": 1.2000000000000002e-08,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.2068560426022306e-05
+      },
+      "parameters": {},
+      "pulse": {
+        "clock_weight": 0.9997355135076217,
+        "cz": {
+          "fidelity": 0.9963355707987285,
+          "mean_survival": 0.9972229893293515,
+          "population_retained": [
+            0.9995247419204425,
+            0.9982166493055922,
+            0.9982257215328311,
+            0.9929248445585402
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.04479613939902464,
+            0.04414502953456304,
+            -0.02277915405732622
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.2644772215112894e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256337036473,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872380618677,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868613171709,
+            "survival": 0.9999671724163767
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 490,
+        "seconds": 0.005435913600000001,
+        "single": 98
+      },
+      "score": 0.946251592263853,
+      "survival": 0.9684391962969057
+    }
+  ],
+  "source_seed": 621101,
+  "stress": [
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.967424989774276,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "echo_t2_s": 0.1
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9391625975507462,
+      "survival": 0.9741927299335947
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.8748108553053249,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "echo_t2_s": 0.02
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.8492674933816657,
+      "survival": 0.9742080981674759
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9910664604608538,
+      "launch": 0.9929889204866377,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7307029591706903,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016453633763039065,
+        "false_positive": 0.0008188344037984224,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 4.800755490892625,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7255799431784201,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "pressure_scale": 4.0
+      },
+      "pulse": {
+        "clock_weight": 0.9996700424932516,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.999999787602229,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9566648568630312,
+      "survival": 0.9721037950425333
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9910664604608534,
+      "launch": 0.9952110046871553,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.34354046554633383,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.03522181807411585,
+        "false_positive": 0.0008149124897836463,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.399036870716096e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.3423023857928457,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "qe_scale": 0.8
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9608625716958138,
+      "survival": 0.9741892390557102
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9817876901877169,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "noise": 2.0
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9973512507109161,
+          "mean_survival": 0.9981377881792621,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875176682444,
+            0.9985029601814692,
+            0.9960395045145823
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.001207718602087502,
+            0.0005278882556717412,
+            -0.06026770678962346
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9997952845545216,
+            "survival": 0.9998359518598223
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9995985301946533,
+            "survival": 0.9999835939737185
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9984487130162517,
+            "survival": 0.9999671882168407
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9531142250681679,
+      "survival": 0.9742014380324776
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.990757715672961,
+      "launch": 0.9965029816996361,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.7203077791637978,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.016429754025400492,
+        "false_positive": 0.0008188349600699086,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 10.799954001495594,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.4386763527110847e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.7177888506848278,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "cz_noise": 2.0
+      },
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.9971438188182221,
+          "mean_survival": 0.9979644273365225,
+          "population_retained": [
+            0.9995212384463806,
+            0.9984460006872015,
+            0.9984717251045729,
+            0.995418745107935
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0019503253665436302,
+            0.0012725405602105795,
+            -0.05927541200280209
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148734187,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329330818,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510407716,
+            "survival": 0.9999671724163768
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9613338046846345,
+      "survival": 0.9737066781015294
+    },
+    {
+      "angles": [
+        0.31,
+        -0.27
+      ],
+      "conditional_projection": 0.9581017931038477,
+      "launch": 0.9919360137181071,
+      "operating_point": {
+        "atoms": 14,
+        "declared": 0.3525213893143334,
+        "depth_k": 0.0004992105419552244,
+        "false_negative": 0.03524524121729482,
+        "false_positive": 0.0008149120082096015,
+        "halo": 6.137729357562183e-05,
+        "lifetime_s": 4.800755490892625,
+        "load_halo": 0.0009335932425362945,
+        "load_s": 0.7720986999999999,
+        "nqubits": 6,
+        "presence_false": 2.399036870716096e-05,
+        "presence_loss": 2.288783435311351e-05,
+        "presence_threshold": 6,
+        "presence_us": 110,
+        "profile": "fast",
+        "read_escape": 0.008048888414178251,
+        "read_s": 0.0018003999999999997,
+        "read_threshold": 5,
+        "read_us": 210,
+        "ready": 0.35001261864331895,
+        "recool_ms": 3,
+        "resonant_hits": 0.08395383865948086,
+        "rise_s": 9.000000000000001e-09,
+        "scatter_hz": 13.284217409278781,
+        "temperature_k": 1.3186989585034302e-05
+      },
+      "parameters": {
+        "cz_noise": 2.0,
+        "echo_t2_s": 0.1,
+        "noise": 2.0,
+        "pressure_scale": 4.0,
+        "qe_scale": 0.8
+      },
+      "pulse": {
+        "clock_weight": 0.9996700424932516,
+        "cz": {
+          "fidelity": 0.9971438188182221,
+          "mean_survival": 0.9979644273365225,
+          "population_retained": [
+            0.9995212384463806,
+            0.9984460006872015,
+            0.9984717251045729,
+            0.995418745107935
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0019503253665436302,
+            0.0012725405602105795,
+            -0.05927541200280209
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.376320137412489e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.999999787602229,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9997952845545216,
+            "survival": 0.9998359518598223
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9995985301946533,
+            "survival": 0.9999835939737185
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9984487130162517,
+            "survival": 0.9999671882168407
+          }
+        }
+      },
+      "resources": {
+        "cz": 6,
+        "depth": 34,
+        "echo": 72,
+        "moves": 24,
+        "pulses": 434,
+        "seconds": 0.0030867928,
+        "single": 98
+      },
+      "score": 0.9234221382192949,
+      "survival": 0.9716390729234147
+    }
+  ],
+  "syndrome_floor": {
+    "field_limit_um": 450,
+    "independent_launch_precision_bound": 0.9486996385738112,
+    "parity_entanglers": 144,
+    "row_span_um": 1616,
+    "sites": 102
+  },
+  "trap_screen": [
+    {
+      "depth_k": 0.00034944737936865706,
+      "power_w": 0.0007215893244940922,
+      "presence_escape": 0.003219506240654277,
+      "pulse": {
+        "clock_weight": 0.9997355133549292,
+        "cz": {
+          "fidelity": 0.9973919589991705,
+          "mean_survival": 0.998142977566365,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984874711398597,
+            0.9985029176339325,
+            0.9960603511389153
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0012076247649880686,
+            0.0005277017220568656,
+            -0.05707040583001945
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.3766959670333355e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148107618,
+            "survival": 0.9998358728604927
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.999887232915864,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510062746,
+            "survival": 0.9999671724163767
+          }
+        }
+      },
+      "read_escape": 0.0624523177393268,
+      "ready": 0.7266336617806501,
+      "scale": 0.7,
+      "single_occupancy": 0.6804351449335055,
+      "sort_escapes": 0
+    },
+    {
+      "depth_k": 0.00042432896066194064,
+      "power_w": 0.0008762156083142549,
+      "presence_escape": 0.0006255912600323476,
+      "pulse": {
+        "clock_weight": 0.9997355135068494,
+        "cz": {
+          "fidelity": 0.9973689084092887,
+          "mean_survival": 0.9981399673222733,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984874665397628,
+            0.998502913427408,
+            0.9960483189691696
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0012076154882886135,
+            0.0005276832814387842,
+            -0.05897798862642011
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.3767331241011908e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148045672,
+            "survival": 0.9998358728604927
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329141618,
+            "survival": 0.9999835860734491
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510028642,
+            "survival": 0.9999671724163767
+          }
+        }
+      },
+      "read_escape": 0.02238396045042571,
+      "ready": 0.917476282347537,
+      "scale": 0.85,
+      "single_occupancy": 0.8224943349454598,
+      "sort_escapes": 0
+    },
+    {
+      "depth_k": 0.0004992105419552244,
+      "power_w": 0.0010308418921344176,
+      "presence_escape": 7.629161707711557e-05,
+      "pulse": {
+        "clock_weight": 0.9997355135076182,
+        "cz": {
+          "fidelity": 0.997351244879851,
+          "mean_survival": 0.998137785089532,
+          "population_retained": [
+            0.9995211703527528,
+            0.9984875135326781,
+            0.9985029563997316,
+            0.9960395000729655
+          ],
+          "residual_phase_rad": [
+            0.0,
+            0.0012077102611177868,
+            0.0005278716750987023,
+            -0.06026755324833693
+          ],
+          "seconds": 1.52e-07
+        },
+        "gate_temp_k": 1.3763535420567236e-05,
+        "pump_s": 0.000566,
+        "pump_z": 0.9999997876022289,
+        "single": {
+          "bb1_pi": {
+            "duration_s": 2.6007999999999997e-06,
+            "fidelity": 0.9998256148678495,
+            "survival": 0.9998358728604928
+          },
+          "half": {
+            "duration_s": 2.7040000000000004e-07,
+            "fidelity": 0.9998872329315516,
+            "survival": 0.9999835860734492
+          },
+          "pi": {
+            "duration_s": 5.2e-07,
+            "fidelity": 0.9995868510377054,
+            "survival": 0.9999671724163767
+          }
+        }
+      },
+      "read_escape": 0.007369770209649364,
+      "ready": 0.717071199481767,
+      "scale": 1.0,
+      "single_occupancy": 0.663841716644573,
+      "sort_escapes": 0
+    }
+  ]
+}

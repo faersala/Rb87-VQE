@@ -1,0 +1,98 @@
+[
+  {
+    "key": "blue",
+    "url": "https://www.toptica.com/downloads/pif/product-info_TOPTICA_ALS-SFG_en.pdf",
+    "product": "TOPTICA ALS-SFG",
+    "exit": 0,
+    "sha256": "7136c6255d1f7d88b48142b28778884774e2da1add5d3ad108661f2db8d9f1b9",
+    "same": true
+  },
+  {
+    "key": "ir",
+    "url": "https://www.precilasers.com/page-53-85.html",
+    "product": "PreciLasers FL-SF-X-Y-CW",
+    "exit": 0,
+    "sha256": "d73c580d1345ced2e2f2a68911227bc72da1fc6cc94e6efdc0514442cf578dfc",
+    "same": true
+  },
+  {
+    "key": "raman",
+    "url": "https://www.precilasers.com/page-49-78.html",
+    "product": "PreciLasers FL-SF 765–798 nm",
+    "exit": 0,
+    "sha256": "720c456e6dd1442182576ecd6d27b00c875d3f9543ee58085fc1063a81e49707",
+    "same": true
+  },
+  {
+    "key": "trap",
+    "url": "https://www.precilasers.com/page-60-104.html",
+    "product": "PreciLasers FL-SF 841–880 nm",
+    "exit": 0,
+    "sha256": "c81d464d4f3085381becf218eef10d4ee6fb39c9ca92d69bb1e7c223f1585d25",
+    "same": false
+  },
+  {
+    "key": "objective",
+    "url": "https://www.navitar.com/-/media/project/oneweb/oneweb/navitar/brochures/special-optics-catalog.pdf?la=en&revision=574e19bf-1749-4d14-b343-35620aa99cf9",
+    "product": "Navitar Special Optics",
+    "exit": 0,
+    "sha256": "6011b401b5341dde64fcf0ce48b20117d8e31362401effa9d58575783ad0baf0",
+    "same": true
+  },
+  {
+    "key": "camera",
+    "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/sys/SCAS0166E_C15550-22UP.pdf",
+    "product": "Hamamatsu ORCA-Quest 2 C15550-22UP",
+    "exit": 0,
+    "sha256": "8497f943da734aada53176b895449849de0e4f1ec904bfb32d2fa7afe7075240",
+    "same": true
+  },
+  {
+    "key": "aod",
+    "url": "https://cdn.sanity.io/files/8jt7x1sz/production/6bf39ae831ec95b1a84d7ef9579a849bb6a7c18c.pdf",
+    "product": "Gooch & Housego AODF 3085 和 AOM",
+    "exit": 0,
+    "sha256": "443b9ecac821d72dc36786cc4c1828c90a3af60e6d78a292ce09d08fe18e29ff",
+    "same": true
+  },
+  {
+    "key": "awg",
+    "url": "https://spectrum-instrumentation.com/dl/m4i66_datasheet_english.pdf",
+    "product": "Spectrum M4i.6622-x8",
+    "exit": 0,
+    "sha256": "03297e5240227cb89993a5ac91ec2df40696c29a906b6fa0d2c20b1cbdd0e6a9",
+    "same": true
+  },
+  {
+    "key": "blue_aom",
+    "url": "https://aaoptoelectronic.com/wp-content/uploads/2024/05/MQ240-Ax-xx-%E2%80%93-MQ240-BxAx-xx-d124.pdf",
+    "product": "AA MQ240-B40A0.2-UV",
+    "exit": 0,
+    "sha256": "1ddbeb7fae6fc41f2efeec0cb00fa0a6190b972ae3111b9bad9aebf7c8d852b1",
+    "same": true
+  },
+  {
+    "key": "rf_amp",
+    "url": "https://aaoptoelectronic.com/wp-content/uploads/2024/03/AMPB-B-30-34-36-10-900-d024.pdf",
+    "product": "AA AMPB-B-36-10.900",
+    "exit": 0,
+    "sha256": "9f2b83f98ae00a6f0aeb744ab940c6c1f1b920d806768ef515d60bbb74009054",
+    "same": true
+  },
+  {
+    "key": "trigger",
+    "url": "https://www.thinksrs.com/downloads/pdfs/catalog/DG645c.pdf",
+    "product": "Stanford Research Systems DG645 + Option 01",
+    "exit": 0,
+    "sha256": "d91db5b26aa928bd12ccade24736b6c94f84819b7b45f008e77a53fbfd6d2fe0",
+    "same": true
+  },
+  {
+    "key": "clock",
+    "url": "https://www.thinksrs.com/downloads/pdfs/catalog/FS730735c.pdf",
+    "product": "Stanford Research Systems FS730/1",
+    "exit": 0,
+    "sha256": "7f0e177c57b52bbc86973a2f2ae4e74168446775eba4d362c4b4796b285715a6",
+    "same": true
+  }
+]

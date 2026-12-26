@@ -1,0 +1,25 @@
+{
+  "isotope": "87Rb",
+  "nuclear_spin": 1.5,
+  "levels": [
+    "5S1/2 F=1 mF=0",
+    "5S1/2 F=2 mF=0",
+    "6P3/2",
+    "53S1/2 mJ=-1/2",
+    "53S1/2 mJ=+1/2"
+  ],
+  "mass_kg": 1.443160895e-25,
+  "D1_m": 7.94978851156e-07,
+  "D2_m": 7.80241209686e-07,
+  "D1_Hz": 5750000,
+  "D2_Hz": 6066600,
+  "hfs_hz": 6834682611,
+  "excited_hz": 266650000,
+  "quadratic_hz_T2": 57515000000.0,
+  "rydberg_s": 7.2e-05,
+  "intermediate_s": 1.1e-07,
+  "references": {
+    "constants": "https://steck.us/alkalidata/rubidium87numbers.pdf Tables 1, 3–5, 8, Fig.2",
+    "lifetimes": "https://arxiv.org/abs/2604.25987v1 Table S1, pp. 13–14"
+  }
+}

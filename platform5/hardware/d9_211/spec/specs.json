@@ -1,0 +1,1525 @@
+{
+  "id": "14c37437ca99",
+  "isotope": "87Rb",
+  "design": {
+    "d": 9,
+    "code": "XZZX",
+    "side": 24,
+    "spares": 19,
+    "confirm": false,
+    "watts": 12.0,
+    "depth_scale": 1.285,
+    "pitch": 12,
+    "gap": 125,
+    "na": 0.6,
+    "noise": 0.3,
+    "read": 195,
+    "presence": 110,
+    "short_us": 110,
+    "rise_ns": 9,
+    "pgc_ms": 3,
+    "parallel": 24,
+    "roi": 3,
+    "cut": 6,
+    "split": false
+  },
+  "budget": {
+    "blue_W": 0.4000000000000001,
+    "coils": {
+      "bias_A": 2.475877128893288,
+      "bias_W": 2.4606044169495798,
+      "cold_mean_W": 132.79657100207538,
+      "duty": 0.7112375533428166,
+      "mot_A": 18.01648938262606,
+      "mot_W": 185.71297343563643
+    },
+    "commercial": {
+      "blue_modulation": {
+        "aom_count": 24,
+        "gate_awg_cards": 12,
+        "limit_W": 0.025132741228718346,
+        "min_rise_ns": 9,
+        "offsets_MHz": [
+          -3.975487413668886,
+          3.6450700532756137
+        ],
+        "per_branch_W": 0.01666666666666667
+      },
+      "camera": {
+        "controller_s": {
+          "presence": 0.013783899999999998,
+          "read": 0.013766699999999998
+        },
+        "frame_us": {
+          "presence": 13424.4,
+          "read": 13492.199999999999
+        },
+        "line_us": 33.9,
+        "magnification": 9.2,
+        "mode": "ultra_quiet",
+        "qe": 0.47,
+        "rms_e": 0.3,
+        "rows": 768
+      },
+      "camera_count": 2,
+      "catalog": "Rb-C1",
+      "drivers": {
+        "bias": "FB1K5020100X",
+        "mot": "FB1K5020100X"
+      },
+      "laser_W": {
+        "blue": 0.4000000000000001,
+        "cooling": 0.2,
+        "gm": 0.2,
+        "ir": 10.448979591836734,
+        "raman": 1.0,
+        "tweezers": 12.0
+      },
+      "objective": "54-18-12",
+      "pending": [
+        "power_at_exact_wavelength",
+        "420_nm_relay_and_window_stack",
+        "SLM_switching_and_spot_uniformity",
+        "AOM_damage_and_complex_drive",
+        "synchronized_independent_movers",
+        "camera_QE_and_latency",
+        "multi_hub_phase_and_trigger_skew",
+        "background_between_probe_pulses",
+        "RF_amplifier_gain_flatness_and_AOD_drive"
+      ],
+      "pump_L_s": 70.0,
+      "rf": {
+        "blue_peak_W": 2.1,
+        "compression_design_limit_W": 3.9810717055349722,
+        "nominal_dc_budget_W": 2472.96,
+        "units": 184
+      },
+      "status": "conditional",
+      "steering": {
+        "access_s": 1.4184397163120568e-05,
+        "aod_count": 160,
+        "aod_span_m": 0.000507702668891941,
+        "awg_cards": 40,
+        "awg_channels": 160,
+        "slm_span_m": 0.0009639279641135015,
+        "static_W": 11.150442477876107
+      },
+      "sync": {
+        "clock_ports": 7,
+        "gate_groups": 2,
+        "mover_groups": 5,
+        "reference_Vpp": [
+          1.5886564694485632,
+          2.517850823588334
+        ],
+        "trigger_ports": 7
+      },
+      "window_required": "4 mm Spectrosil + 3.2 mm N-BK7 + 1 mm silica + 1.65 air (catalog notation)"
+    },
+    "delay_s": 0.013766699999999998,
+    "feedback_s": 0.005428603880738287,
+    "field_m": 0.000384,
+    "geometry": {
+      "batch_cross_phase_rad": 0.17071663183424216,
+      "batch_s": 0.00022465223929582392,
+      "cross_phase_rad": 0.0098331969441897,
+      "cross_shift_Hz": 10279.881364360022,
+      "cycle_s": 0.024805234633026457,
+      "field_center_y_m": -0.0001085,
+      "field_required_m": 0.0003615093359790311,
+      "fixed_s": 0.02210940776147657,
+      "gate_move_m": 7.364299016199709e-06,
+      "gates_per_round": 288,
+      "layers": 12,
+      "max_driven_atoms": 48,
+      "max_simultaneous_pairs": 24,
+      "min_gate_sweep_m": 7.364299016199704e-06,
+      "min_interpair_m": 1.5794711140125355e-05,
+      "min_read_sweep_m": 5.999999999999997e-06,
+      "min_separation_m": 5.999999999999997e-06,
+      "pairs_per_layer": 72,
+      "read_move_m": 0.000227,
+      "required_lanes": 80
+    },
+    "initial_sites": 576,
+    "ir_W": 10.448979591836734,
+    "long_s": 0.0010743019403691434,
+    "min_pupil_m": 0.024383999999999996,
+    "mobile_capacity": 80,
+    "recool_s": 0.003,
+    "repair_s": 0.002148603880738287,
+    "required_targets": 180,
+    "roi_px": 768,
+    "scale": 1.285,
+    "short_s": 0.00010999999999999999,
+    "static_share": 0.9292035398230089,
+    "trap": {
+      "depth_K": 0.0004992105419552243,
+      "effective_na": 0.3535533905932738,
+      "peak_scattering_s_inv": 13.284217409278781,
+      "power_W": 0.0010308418921344176,
+      "waist_m": 7.670695013658543e-07
+    },
+    "trap_W": 12.0
+  },
+  "source_sha256": {
+    "periodic_results/run.json": "47f1e49f3554a658ea441d46d388ac7b3cd6e443a6055f8a2a9f539f97d3bead",
+    "periodic_results/raw.json.gz": "4700a19caadd6bb664ee25c9a6e6a0491a6dd27343cc1153339395709aea2e5a",
+    "periodic_results/final-lock.json": "ad06d2f85d7740d09d972436020f9acb0bf4326cfdec9d78b16a3812154cc53d",
+    "periodic_results/validation.json": "68ce36e5b383d55ffeabbc463f6cb58647bdb080edd32ca6209bc80a4403024e",
+    "periodic_results/final.json": "646b05b8b380b1093b0c04562a7f27eb98c7b2a99372176c10eb7441dac753b9",
+    "hardware/d9_211/head/parameters.json": "07b3109c27a6890d1aad95f663f7c7c39c3d70e90dcf61ea945aeb2d09091d9b",
+    "hardware/flexible/geometry.py": "b76689b76b7dd6b5a24b468bae458157ad6072f559df4d6af7ced64af6d9c761",
+    "atoms/Rb87.json": "fac2c6e95c8049d6a4a731313596b2609345b5c326d83d7092a0fe71b16c5eb1",
+    "hardware/R1.json": "2a498b09e1a674a78d847c1694745d8a49cd0c6711202f98b18e599ff6a6410a",
+    "hardware/commercial/catalog.json": "c9c845b6cbb8686321718a3a106a3317cd380bee3885b639eb9bda4f42532c40",
+    "hardware/commercial/sources.json": "3006b06f36275d232a1c51cd760937c16d0a295d956b45d3b09e8db6bab847ba",
+    "hardware/mechanical.json": "7f326d4786f81ed301e8d394a8f1091cda70aa45de47e583f3ef212b452f7bb9",
+    "hardware/optics.csv": "c7855b5bc37e701378139b3a1bef4e2f0f59af5734ec15b54c5e9e7eb84ff8f5",
+    "protocols/batch.json": "a639b83fd4c0d14f16297bc3ab6b1adcd5480d4ee824f3bcdca280e110cc7b31",
+    "protocols/storage/bind.py": "6bb7e09e3368cc2fe56c81d7fdb1da335dcfe8824133a933559789ce4eb05687",
+    "protocols/qualified/__init__.py": "102f0fc14c818cf1d9fa409418aa750eeae01ff23d498d0ce9d52b958133a8fd",
+    "protocols/logical/passive.py": "af57a39bd5f687cf9238301ee1253cace7e55971cbf534a561d564625430eec5",
+    "optimization/loop/config.json": "a8e518c9026b49dba5bf2f244bb84b138d91af59935d5484451aadbe1f1e6ab9",
+    "optimization/lifetime/model.py": "413f65110e9ae903f72e90ce2975bd7e59a404cc19b05872ca7e69bc531f920b"
+  },
+  "hardware_digest": "6bb4ac9fc3b1beebd64c93493592d258b0a926991a54a2d3ddf58a94ec7bd2ee",
+  "catalog_version": "Rb-C1",
+  "source_index": "hardware/commercial/sources.json",
+  "scope": [
+    "16 个冻结物理批次重新绑定到同一套 Rb-C1 硬件，未重跑仿真。均值按批等权。",
+    "211 ms 为真齐备后写入已编码态的末端对照，逻辑误差按 I、X、Y、Z 计，k=0。无中途门或读出，末端恢复理想，库存按 180 枚原子全程常驻估算。",
+    "terminal.ready 为真齐备下保守均值，terminal.declared 为按宣告启动计分。误宣告及库存耗尽记零。同时区间只覆盖 d=9 该组测点，不含系统误差。",
+    "主动纠错配置是同一设备预留能力。门位、辅助搬运和读出时序不在 211 ms 内执行。",
+    "光功率为条件预算。前三组参考 R1 端面效率，光镊按静态及移动效率计算，里德堡光仅给出图案后功率，不能据此推定原子端耦合。",
+    "54-18-12 需目录指定窗栈。光路合束、临时落点、静态图案切换、实时补位、回波脉冲及散射影响未经整机验证。阱峰值散射次数不等于退相干概率。"
+  ],
+  "statistics": {
+    "source": {
+      "depth_K": {
+        "min": 0.0004992105419552244,
+        "mean": 0.0004992105419552244,
+        "max": 0.0004992105419552244
+      },
+      "life_s": {
+        "min": 10.799954001495594,
+        "mean": 10.799954001495594,
+        "max": 10.799954001495594
+      },
+      "loading": {
+        "min": 0.6597466543921452,
+        "mean": 0.6681875200122241,
+        "max": 0.6731435616702017
+      },
+      "pre_gate_K": {
+        "min": 1.3802880022791436e-05,
+        "mean": 1.4420013717069148e-05,
+        "max": 1.5282838586193325e-05
+      },
+      "pre_transfer_K": {
+        "min": 1.5477242423401765e-05,
+        "mean": 1.5477242423401765e-05,
+        "max": 1.5477242423401765e-05
+      },
+      "segment_capture": {
+        "min": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "segment_distance_m": {
+        "min": 1e-05,
+        "mean": 1e-05,
+        "max": 1e-05
+      },
+      "temp_K": {
+        "min": 1.4357653112911289e-05,
+        "mean": 1.4357653112911289e-05,
+        "max": 1.4357653112911289e-05
+      }
+    },
+    "start": {
+      "before_confirm": {
+        "min": 2591,
+        "mean": 2684,
+        "max": 2761
+      },
+      "cycle_s": {
+        "min": 0.7263228086914061,
+        "mean": 0.7263448956359863,
+        "max": 0.7263725718749999
+      },
+      "declared": {
+        "min": 4096,
+        "mean": 4096,
+        "max": 4096
+      },
+      "false_ready": {
+        "min": 1335,
+        "mean": 1412,
+        "max": 1505
+      },
+      "false_reports": {
+        "min": 0.37744140625,
+        "mean": 0.4088592529296875,
+        "max": 0.455810546875
+      },
+      "fill": {
+        "min": 0.9974745008680556,
+        "mean": 0.9976475185818142,
+        "max": 0.9978013780381945
+      },
+      "first_report": {
+        "min": 4096,
+        "mean": 4096,
+        "max": 4096
+      },
+      "frames": {
+        "min": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "full": {
+        "min": 2591,
+        "mean": 2684,
+        "max": 2761
+      },
+      "loaded": {
+        "min": 380.06787109375,
+        "mean": 384.9033203125,
+        "max": 387.487060546875
+      },
+      "missed": {
+        "min": 109.2021484375,
+        "mean": 111.19158935546875,
+        "max": 112.482666015625
+      },
+      "move_s": {
+        "min": 0.00614890869140625,
+        "mean": 0.006170995635986328,
+        "max": 0.006198671874999999
+      },
+      "ready": {
+        "min": 2591,
+        "mean": 2684,
+        "max": 2761
+      },
+      "reports": {
+        "min": 269.164306640625,
+        "mean": 273.54833984375,
+        "max": 277.481201171875
+      },
+      "routed": {
+        "min": 4096,
+        "mean": 4096,
+        "max": 4096
+      },
+      "segments": {
+        "min": 741.825927734375,
+        "mean": 742.8892059326172,
+        "max": 744.387939453125
+      },
+      "shots": {
+        "min": 4096,
+        "mean": 4096,
+        "max": 4096
+      },
+      "targets": {
+        "min": 180,
+        "mean": 180,
+        "max": 180
+      },
+      "unroutable": {
+        "min": 0,
+        "mean": 0,
+        "max": 0
+      }
+    },
+    "channel": {
+      "T2": {
+        "min": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "cross": {
+        "min": 2.4172745759415134e-05,
+        "mean": 2.4172745759415134e-05,
+        "max": 2.4172745759415134e-05
+      },
+      "cz_us": {
+        "min": 0.1522392958239495,
+        "mean": 0.1522392958239495,
+        "max": 0.1522392958239495
+      },
+      "fb_us": {
+        "min": 5428.6038807382865,
+        "mean": 5428.6038807382865,
+        "max": 5428.6038807382865
+      },
+      "h_us": {
+        "min": 2.25,
+        "mean": 2.25,
+        "max": 2.25
+      },
+      "leakage": {
+        "min": 0.0005177261837958635,
+        "mean": 0.0005721046037625716,
+        "max": 0.0006166998478598362
+      },
+      "lifetime": {
+        "min": 10.799954001495594,
+        "mean": 10.799954001495594,
+        "max": 10.799954001495594
+      },
+      "long_loss": {
+        "min": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "long_us": {
+        "min": 1074.3019403691435,
+        "mean": 1074.3019403691435,
+        "max": 1074.3019403691435
+      },
+      "photon": {
+        "min": 0.0010924033403066913,
+        "mean": 0.0010930266030448887,
+        "max": 0.001093656100793261
+      },
+      "prep": {
+        "min": 0.0002645926631926754,
+        "mean": 0.00026459266327025915,
+        "max": 0.00026459266359024625
+      },
+      "prep_optical": {
+        "min": 1.709743457922741e-14,
+        "mean": 9.468814621271804e-14,
+        "max": 4.147793219999585e-13
+      },
+      "prep_us": {
+        "min": 566.0,
+        "mean": 566.0,
+        "max": 566.0
+      },
+      "read": {
+        "min": 0.009134964666349998,
+        "mean": 0.01009883621853061,
+        "max": 0.010801103634019205
+      },
+      "read_us": {
+        "min": 13961.699999999999,
+        "mean": 13961.699999999999,
+        "max": 13961.699999999999
+      },
+      "scatter": {
+        "min": 0.009265317042866492,
+        "mean": 0.009265317042866492,
+        "max": 0.009265317042866492
+      },
+      "short_loss": {
+        "min": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "short_us": {
+        "min": 109.99999999999999,
+        "mean": 109.99999999999999,
+        "max": 109.99999999999999
+      },
+      "single_background": {
+        "min": 2.083341989523691e-07,
+        "mean": 2.083341989523691e-07,
+        "max": 2.083341989523691e-07
+      },
+      "CZ": [
+        {
+          "min": 0.9979170822265669,
+          "mean": 0.9979604302808209,
+          "max": 0.9980164786165161
+        },
+        {
+          "min": 4.3755339331500484e-05,
+          "mean": 5.308563335236194e-05,
+          "max": 6.805293236560053e-05
+        },
+        {
+          "min": 4.2223655399685585e-05,
+          "mean": 5.0592847055206e-05,
+          "max": 5.727995338414144e-05
+        },
+        {
+          "min": 0.00023810782735786827,
+          "mean": 0.00027076003196404224,
+          "max": 0.00031068860890302673
+        }
+      ],
+      "single": [
+        {
+          "min": 0.9998408307273852,
+          "mean": 0.99984110685113,
+          "max": 0.999841396706871
+        },
+        {
+          "min": 1.310125596544154e-08,
+          "mean": 1.3421105688249476e-08,
+          "max": 1.3907890626297411e-08
+        },
+        {
+          "min": 5.275132256634534e-06,
+          "mean": 5.443668691829754e-06,
+          "max": 5.61475365342391e-06
+        },
+        {
+          "min": 5.3165534265727115e-06,
+          "mean": 5.440116688433178e-06,
+          "max": 5.564297423770121e-06
+        }
+      ]
+    },
+    "control": {
+      "eta": {
+        "min": 0.0409375574733311,
+        "mean": 0.0409375574733311,
+        "max": 0.0409375574733311
+      },
+      "gate_F": {
+        "min": 0.9979928478371254,
+        "mean": 0.9980353179832953,
+        "max": 0.9980869551321264
+      },
+      "long_K": {
+        "min": 1.3436841048472535e-05,
+        "mean": 1.4229138549411585e-05,
+        "max": 1.5666918799160126e-05
+      },
+      "max_scatter": {
+        "min": 0.014579163792424365,
+        "mean": 0.014579163792424365,
+        "max": 0.014579163792424365
+      },
+      "mobile_K": {
+        "min": 1.2470484154239404e-05,
+        "mean": 1.3418029224606905e-05,
+        "max": 1.427766169272836e-05
+      },
+      "phase_rms_rad": {
+        "min": 0.06177556765174371,
+        "mean": 0.0658327731891481,
+        "max": 0.07056729526927592
+      },
+      "read_K": {
+        "min": 1.2470484154239404e-05,
+        "mean": 1.3418029224606905e-05,
+        "max": 1.427766169272836e-05
+      },
+      "read_loss": {
+        "min": 0.0035066659584916393,
+        "mean": 0.00427369944665645,
+        "max": 0.004807067103989593
+      },
+      "read_optical": {
+        "min": 0.002214745700926224,
+        "mean": 0.002981779189091035,
+        "max": 0.0035151468464241775
+      },
+      "single_F": {
+        "min": 0.9998445617137077,
+        "mean": 0.9998447392532921,
+        "max": 0.9998449316597535
+      },
+      "spam": {
+        "min": 0.009484965706201276,
+        "mean": 0.01044841012189806,
+        "max": 0.011150393304434125
+      },
+      "threshold": {
+        "min": 4,
+        "mean": 4,
+        "max": 4
+      },
+      "within": {
+        "min": 0.00026440116786086154,
+        "mean": 0.0002995508098972491,
+        "max": 0.00032201921942809353
+      }
+    },
+    "presence": {
+      "eta": {
+        "min": 0.0409375574733311,
+        "mean": 0.0409375574733311,
+        "max": 0.0409375574733311
+      },
+      "presence_detect": {
+        "min": 0.7065184733503523,
+        "mean": 0.7095605929794141,
+        "max": 0.7155400629328424
+      },
+      "presence_false": {
+        "min": 2.2449776617012813e-05,
+        "mean": 2.2449776617012813e-05,
+        "max": 2.2449776617012813e-05
+      },
+      "presence_loss": {
+        "min": 0.0013770855733448162,
+        "mean": 0.0014837597744891753,
+        "max": 0.001651390662001706
+      },
+      "presence_threshold": {
+        "min": 6,
+        "mean": 6,
+        "max": 6
+      },
+      "read_s": {
+        "min": 0.013893899999999999,
+        "mean": 0.013893899999999999,
+        "max": 0.013893899999999999
+      }
+    }
+  },
+  "batches": [
+    {
+      "seed": 1434101,
+      "logical_seed": 3789597651,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106343,
+        729,
+        8,
+        920
+      ],
+      "ready_count": 2672,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263396202148437,
+      "loading": 0.6719562462298683,
+      "gate_F_active_only": 0.9980080686314876,
+      "F": 0.9897716049382717,
+      "ready": 0.9897716037134092,
+      "declared": 0.6456713196099193
+    },
+    {
+      "seed": 1434102,
+      "logical_seed": 2684122249,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106388,
+        713,
+        12,
+        887
+      ],
+      "ready_count": 2703,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263524571289062,
+      "loading": 0.6668874354152016,
+      "gate_F_active_only": 0.9980826583910369,
+      "F": 0.9900493827160494,
+      "ready": 0.990049381491187,
+      "declared": 0.6533455757252633
+    },
+    {
+      "seed": 1434103,
+      "logical_seed": 472601781,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106429,
+        685,
+        7,
+        879
+      ],
+      "ready_count": 2703,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263319126953125,
+      "loading": 0.6688847585805666,
+      "gate_F_active_only": 0.9980379100682096,
+      "F": 0.9903024691358024,
+      "ready": 0.99030246791094,
+      "declared": 0.6535125905183766
+    },
+    {
+      "seed": 1434104,
+      "logical_seed": 4092583011,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106456,
+        680,
+        11,
+        853
+      ],
+      "ready_count": 2750,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263725718749999,
+      "loading": 0.6614752901732862,
+      "gate_F_active_only": 0.9980666249855937,
+      "F": 0.9904691358024691,
+      "ready": 0.9904691345776067,
+      "declared": 0.6649878222872115
+    },
+    {
+      "seed": 1434105,
+      "logical_seed": 4250077649,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106416,
+        701,
+        11,
+        872
+      ],
+      "ready_count": 2704,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263479185546873,
+      "loading": 0.6705306536185214,
+      "gate_F_active_only": 0.9980869551321264,
+      "F": 0.9902222222222222,
+      "ready": 0.9902222209973597,
+      "declared": 0.6537013880802882
+    },
+    {
+      "seed": 1434106,
+      "logical_seed": 45158572,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106399,
+        685,
+        12,
+        904
+      ],
+      "ready_count": 2733,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263457701171874,
+      "loading": 0.6670156515357851,
+      "gate_F_active_only": 0.9980150427074829,
+      "F": 0.9901172839506173,
+      "ready": 0.9901172827257549,
+      "declared": 0.6606422201390352
+    },
+    {
+      "seed": 1434107,
+      "logical_seed": 1573108547,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106357,
+        724,
+        13,
+        906
+      ],
+      "ready_count": 2761,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263292808593749,
+      "loading": 0.6723195455136298,
+      "gate_F_active_only": 0.998016395656934,
+      "F": 0.989858024691358,
+      "ready": 0.9898580234664955,
+      "declared": 0.6672358405251451
+    },
+    {
+      "seed": 1434108,
+      "logical_seed": 4118240793,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106435,
+        661,
+        9,
+        895
+      ],
+      "ready_count": 2630,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263381163085938,
+      "loading": 0.6695020196981548,
+      "gate_F_active_only": 0.9980203393675229,
+      "F": 0.9903395061728395,
+      "ready": 0.9903395049479771,
+      "declared": 0.635886937991499
+    },
+    {
+      "seed": 1434109,
+      "logical_seed": 3773278419,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106347,
+        727,
+        14,
+        912
+      ],
+      "ready_count": 2760,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263410972656249,
+      "loading": 0.6703714919435817,
+      "gate_F_active_only": 0.9980206191069741,
+      "F": 0.9897962962962963,
+      "ready": 0.9897962950714339,
+      "declared": 0.666952581639931
+    },
+    {
+      "seed": 1434110,
+      "logical_seed": 960635207,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106374,
+        702,
+        9,
+        915
+      ],
+      "ready_count": 2657,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263440513671874,
+      "loading": 0.6670145701937911,
+      "gate_F_active_only": 0.9979928478371254,
+      "F": 0.9899629629629629,
+      "ready": 0.9899629617381005,
+      "declared": 0.6421707981782552
+    },
+    {
+      "seed": 1434111,
+      "logical_seed": 704172674,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106380,
+        681,
+        8,
+        931
+      ],
+      "ready_count": 2662,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263576133789061,
+      "loading": 0.6656225175251923,
+      "gate_F_active_only": 0.997998159238726,
+      "F": 0.99,
+      "ready": 0.9899999987751376,
+      "declared": 0.643403319516459
+    },
+    {
+      "seed": 1434112,
+      "logical_seed": 3343806081,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106434,
+        688,
+        9,
+        869
+      ],
+      "ready_count": 2591,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263228086914061,
+      "loading": 0.6681845038866184,
+      "gate_F_active_only": 0.9980686576620327,
+      "F": 0.9903333333333333,
+      "ready": 0.9903333321084709,
+      "declared": 0.6264535311262324
+    },
+    {
+      "seed": 1434113,
+      "logical_seed": 1304211273,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106417,
+        658,
+        4,
+        921
+      ],
+      "ready_count": 2592,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263571299804686,
+      "loading": 0.6667445197960632,
+      "gate_F_active_only": 0.9980361364384578,
+      "F": 0.9902283950617284,
+      "ready": 0.9902283938368659,
+      "declared": 0.6266289054748917
+    },
+    {
+      "seed": 1434114,
+      "logical_seed": 4178101300,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106395,
+        656,
+        11,
+        938
+      ],
+      "ready_count": 2671,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263666099609374,
+      "loading": 0.6597466543921452,
+      "gate_F_active_only": 0.9980448366143623,
+      "F": 0.9900925925925926,
+      "ready": 0.9900925913677301,
+      "declared": 0.6456389920759783
+    },
+    {
+      "seed": 1434115,
+      "logical_seed": 2862596931,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106386,
+        695,
+        18,
+        901
+      ],
+      "ready_count": 2630,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263454478515624,
+      "loading": 0.6731435616702017,
+      "gate_F_active_only": 0.9980179477022849,
+      "F": 0.990037037037037,
+      "ready": 0.9900370358121746,
+      "declared": 0.6356927256313524
+    },
+    {
+      "seed": 1434116,
+      "logical_seed": 3154055123,
+      "shots": 108000,
+      "counts_IXYZ": [
+        106417,
+        661,
+        10,
+        912
+      ],
+      "ready_count": 2725,
+      "declared_count": 4096,
+      "attempted": 4096,
+      "assembly_s": 0.7263259239257812,
+      "loading": 0.6716009000229785,
+      "gate_F_active_only": 0.9980518881923673,
+      "F": 0.9902283950617284,
+      "ready": 0.9902283938368659,
+      "declared": 0.6587823176771141
+    }
+  ],
+  "start": {
+    "attempted": 65536,
+    "ready_count": 42944,
+    "declared_count": 65536,
+    "rate": 0.6552734375,
+    "ready_lcb": 0.6480898964556853,
+    "precision": 0.6552734375,
+    "precision_ucb": 0.6589030294995236
+  },
+  "terminal": {
+    "period": 211,
+    "k": 0,
+    "ms": 211,
+    "batches": 16,
+    "shots": 1728000,
+    "ready": 0.9901130388985944,
+    "ready_se": 5.1175404477601725e-05,
+    "upper": 0.9901130401234568,
+    "upper_se": 5.117540447760515e-05,
+    "declared": 0.6487941791373095,
+    "declared_se": 0.0033295030322656014,
+    "declared_upper": 0.6487941799399294,
+    "declared_upper_se": 0.003329503036393506,
+    "stock": 0.9999999987751376,
+    "stock_se": 0.0,
+    "F": 0.9901130401234568,
+    "F_se": 5.117540447760515e-05,
+    "lo": 0.9899051229097234,
+    "hi": 0.9903209561123277
+  },
+  "counts_IXYZ": [
+    1702373,
+    11046,
+    166,
+    14415
+  ],
+  "family": 49,
+  "mean_prefix_ms": 211,
+  "confirmed_prefix_ms": 209,
+  "first_confirmed_failure_ms": 214,
+  "terminal_grid": [
+    {
+      "ms": 168,
+      "ready": 0.9954236110858334,
+      "lo": 0.9950358700466951,
+      "hi": 0.9958113521502494,
+      "declared": 0.6522740978499184
+    },
+    {
+      "ms": 170,
+      "ready": 0.9951111110800772,
+      "lo": 0.9947017330371825,
+      "hi": 0.9955204891540058,
+      "declared": 0.6520692291056408
+    },
+    {
+      "ms": 172,
+      "ready": 0.9950034721842265,
+      "lo": 0.9946195306811629,
+      "hi": 0.9953874137252858,
+      "declared": 0.6519991361580993
+    },
+    {
+      "ms": 174,
+      "ready": 0.9946649305091616,
+      "lo": 0.9941850753374818,
+      "hi": 0.9951447857272354,
+      "declared": 0.6517754626499921
+    },
+    {
+      "ms": 176,
+      "ready": 0.9944652777212788,
+      "lo": 0.9940628947562999,
+      "hi": 0.9948676607427566,
+      "declared": 0.651645759121642
+    },
+    {
+      "ms": 185,
+      "ready": 0.9935468748670655,
+      "lo": 0.9929758905172333,
+      "hi": 0.9941178593498322,
+      "declared": 0.6510460356794932
+    },
+    {
+      "ms": 187,
+      "ready": 0.993513888729171,
+      "lo": 0.9931508154577625,
+      "hi": 0.9938769621602974,
+      "declared": 0.6510235069076025
+    },
+    {
+      "ms": 189,
+      "ready": 0.9931388886974295,
+      "lo": 0.9926694842986683,
+      "hi": 0.99360829328765,
+      "declared": 0.6507759745720787
+    },
+    {
+      "ms": 190,
+      "ready": 0.9930434025683316,
+      "lo": 0.9926482769361762,
+      "hi": 0.9934385284099332,
+      "declared": 0.6507134279362147
+    },
+    {
+      "ms": 191,
+      "ready": 0.9927673608821148,
+      "lo": 0.9923066431728755,
+      "hi": 0.9932280788203504,
+      "declared": 0.6505361686901412
+    },
+    {
+      "ms": 193,
+      "ready": 0.9922951386155956,
+      "lo": 0.9917863607003797,
+      "hi": 0.9928039168041046,
+      "declared": 0.6502247944206632
+    },
+    {
+      "ms": 195,
+      "ready": 0.9923072913412061,
+      "lo": 0.9918305428239126,
+      "hi": 0.9927840401839602,
+      "declared": 0.6502332634382644
+    },
+    {
+      "ms": 206,
+      "ready": 0.9907905084390003,
+      "lo": 0.9906188881626783,
+      "hi": 0.9909621295355813,
+      "declared": 0.6492385651664749
+    },
+    {
+      "ms": 208,
+      "ready": 0.9903923601468272,
+      "lo": 0.9901394469389301,
+      "hi": 0.9906452743190082,
+      "declared": 0.6489765205186957
+    },
+    {
+      "ms": 209,
+      "ready": 0.990267360066318,
+      "lo": 0.9900160085592243,
+      "hi": 0.9905187126182048,
+      "declared": 0.6488967767156388
+    },
+    {
+      "ms": 210,
+      "ready": 0.9900381933129379,
+      "lo": 0.9897804026318175,
+      "hi": 0.9902959851255647,
+      "declared": 0.6487459109391757
+    },
+    {
+      "ms": 211,
+      "ready": 0.9901130388985944,
+      "lo": 0.9899051229097234,
+      "hi": 0.9903209561123277,
+      "declared": 0.6487941791373095
+    },
+    {
+      "ms": 212,
+      "ready": 0.9898175141067727,
+      "lo": 0.9895785821939305,
+      "hi": 0.9900564473449409,
+      "declared": 0.6486002336459502
+    },
+    {
+      "ms": 214,
+      "ready": 0.9895586404257192,
+      "lo": 0.9893127673691415,
+      "hi": 0.9898045150318863,
+      "declared": 0.6484330444542796
+    },
+    {
+      "ms": 216,
+      "ready": 0.989202930290121,
+      "lo": 0.988888116453502,
+      "hi": 0.9895177459353842,
+      "declared": 0.6481967764411636
+    }
+  ],
+  "limits": {
+    "field_um": 450,
+    "trap_W": 30,
+    "blue_W": 5,
+    "ir_W": 100,
+    "camera_Mpixel_s": 600,
+    "blue_radius_um": 3.0,
+    "ir_radius_um": 4.0,
+    "pattern_efficiency": 0.6,
+    "margin": 1.5,
+    "max_depth_K": 0.0005
+  },
+  "source_gas": {
+    "vapor_Pa": 6.499845297332301e-05,
+    "Rb_Pa": 2.7590111858809852e-08,
+    "H2_Pa": 3e-08,
+    "density_m3": 6594534102010.902,
+    "thermal_m_s": 270.3428884514555,
+    "lifetime_s": 10.799954001495594,
+    "cross_bracket_s": [
+      5.399977000747797,
+      21.59990800299119
+    ]
+  },
+  "vacuum": {
+    "room_K": 300,
+    "Rb_fraction": 0.99,
+    "inlet_diameter_m": 0.00012328828005937954,
+    "pump_m3_s": 0.0019,
+    "H2_load_Pa_m3_s": 3e-10,
+    "H2_loss_m2": 3e-18,
+    "Rb_loss_m2": 3e-17,
+    "H2_pump_m3_s": 0.01
+  },
+  "speed_estimate_L_s": {
+    "Rb": {
+      "template": 2.1315286447736432,
+      "with_spool_and_flange": 2.0361770957273593,
+      "used": 1.9
+    },
+    "H2": {
+      "template": 11.967009138652951,
+      "with_spool_and_flange": 11.50627148348159,
+      "used": 10.0
+    }
+  },
+  "assumed_pump_path_mm": {
+    "axis_deg": 45,
+    "corner_outer_radius_mm": 20,
+    "wall_mm": 2,
+    "neck_id_mm": 12,
+    "neck_total_mm": 6,
+    "flare_length_mm": 14,
+    "bore_mm": 36,
+    "straight_mm": 50,
+    "side_inlet_radius_mm": 65
+  },
+  "flange_and_spool": {
+    "bore_mm": 35.0,
+    "length_mm": 20.0
+  },
+  "side_access": {
+    "azimuth_deg": -45,
+    "batches": [
+      {
+        "layer": 1,
+        "chunk": 1,
+        "pairs": 24,
+        "distinct_projections": 7,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 1,
+        "chunk": 2,
+        "pairs": 24,
+        "distinct_projections": 10,
+        "largest_collinear_group": 3
+      },
+      {
+        "layer": 1,
+        "chunk": 3,
+        "pairs": 24,
+        "distinct_projections": 7,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 2,
+        "chunk": 1,
+        "pairs": 24,
+        "distinct_projections": 7,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 2,
+        "chunk": 2,
+        "pairs": 24,
+        "distinct_projections": 10,
+        "largest_collinear_group": 3
+      },
+      {
+        "layer": 2,
+        "chunk": 3,
+        "pairs": 24,
+        "distinct_projections": 7,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 3,
+        "chunk": 1,
+        "pairs": 24,
+        "distinct_projections": 6,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 3,
+        "chunk": 2,
+        "pairs": 24,
+        "distinct_projections": 10,
+        "largest_collinear_group": 3
+      },
+      {
+        "layer": 3,
+        "chunk": 3,
+        "pairs": 24,
+        "distinct_projections": 6,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 4,
+        "chunk": 1,
+        "pairs": 24,
+        "distinct_projections": 6,
+        "largest_collinear_group": 6
+      },
+      {
+        "layer": 4,
+        "chunk": 2,
+        "pairs": 24,
+        "distinct_projections": 10,
+        "largest_collinear_group": 3
+      },
+      {
+        "layer": 4,
+        "chunk": 3,
+        "pairs": 24,
+        "distinct_projections": 6,
+        "largest_collinear_group": 6
+      }
+    ],
+    "interpretation": "Z1/Z2 为预留。按平行主光线投影，多对共线，不能据此逐对独立寻址。门仿真取轴向速度，多普勒投影、偏振、三维选址与邻位串扰均须重验。"
+  },
+  "mot": {
+    "beam_radius_m": 0.007,
+    "gradient_T_m": 0.12,
+    "detuning_Hz": -14500000.0,
+    "s_per_beam": 1.2,
+    "beta_m3_s": 1e-16,
+    "mot_s": 0.5
+  },
+  "gm": {
+    "load_s": 0.2,
+    "detuning_Hz": 24000000,
+    "damping_s_inv": 2000,
+    "scatter_s_inv": 1000000,
+    "collision_m3_s": 1e-16
+  },
+  "pgc": {
+    "pgc_s": 0.003,
+    "damping_s_inv": 500,
+    "scatter_s_inv": 50000,
+    "collision_m3_s": 1e-16
+  },
+  "trap": {
+    "radial_Hz": 90686.27239003706,
+    "axial_Hz": 22671.568097509265,
+    "shift_Hz_K": 32800000000.0
+  },
+  "trap_budget": {
+    "static_count": 756,
+    "mobile_count": 80,
+    "static_setpoint_W": 0.7793164704536196,
+    "mobile_setpoint_W": 0.08246735137075341,
+    "peak_events_per_211ms": 2.802969873357823
+  },
+  "coil_design": {
+    "bias_radius_mm": 65,
+    "bias_separation_mm": 65,
+    "bias_turns": 40,
+    "mot_radius_mm": 90,
+    "mot_separation_mm": 90,
+    "mot_turns": 50,
+    "bias_winding_mm": 10,
+    "mot_winding_mm": 12
+  },
+  "coil_limits": {
+    "bias_max_A": 5,
+    "mot_max_A": 22,
+    "bias_copper_mm2": 1.4,
+    "mot_copper_mm2": 1.7,
+    "max_mot_duty": 0.72,
+    "max_avg_W": 170
+  },
+  "dc_voltage_V": {
+    "mot": 10.307944544108912,
+    "bias": 0.9938313934219606
+  },
+  "bias_T": 0.00137,
+  "echo_T2_s": 1.0,
+  "active_only": {
+    "cz": {
+      "blue_hz": 670000000,
+      "ir_hz": 460000000,
+      "red_hz": 7800000000,
+      "split_hz": 38500000,
+      "blockade_hz": 950000000,
+      "spacing_m": 1.73e-06,
+      "sech_exponent": 0.3,
+      "fit_steps": 128,
+      "test_steps": 256
+    },
+    "pulse": {
+      "control": [
+        152.23929582394948,
+        0.9897715388638265,
+        0.5377126741970235,
+        0.4139261380984728,
+        1.0543878686691763,
+        0.5856891113142848
+      ],
+      "z_rad": 2.088524545099447,
+      "start_z_rad": 1.1943322892468227
+    },
+    "local": {
+      "bias": 0.00137,
+      "detuning": 550000000000.0,
+      "rabi": 1000000.0,
+      "cycles": 40,
+      "selective": 125000,
+      "pump": 6e-06,
+      "pump_sat": 0.25,
+      "probe_sat": 0.14,
+      "probe_hz": -2000000.0
+    },
+    "optical_rise_s": 9.000000000000001e-09
+  },
+  "camera": {
+    "magnification": 9.2,
+    "frame_and_processing_s": {
+      "presence": 0.013893899999999999,
+      "local": 0.013961699999999999
+    },
+    "transmission": 0.52,
+    "pixels_per_arm": 9,
+    "integration_radius_m": 7.5e-07,
+    "pixel_um": 4.6
+  },
+  "objective": {
+    "source": "objective",
+    "model": "54-18-12",
+    "band_nm": [
+      532,
+      1064
+    ],
+    "NA": 0.6,
+    "field_um": 820,
+    "vacuum_mm": 16,
+    "window": "4 mm Spectrosil + 3.2 mm N-BK7 + 1 mm silica + 1.65 air (catalog notation)",
+    "aperture_mm": 15.2,
+    "efl_mm": 12.3,
+    "diameter_at_pupil_mm": 14.76,
+    "diameter_at_vacuum_face_mm": 24.383999999999997,
+    "camera_field_mm": 0.384,
+    "usable_radius_margin_um": 11.245332010484447
+  },
+  "registration": {
+    "registration_sigma_m": 2e-08,
+    "moving_power_relative_rms": 0.02,
+    "handoff_fraction_each": 0.15
+  },
+  "optics": [
+    {
+      "id": "L01A",
+      "group": "cooling",
+      "use": "冷却与制备主光",
+      "stage": "装载",
+      "wavelength_nm": 780.2412,
+      "source_W": 0.2,
+      "fraction": 0.76,
+      "branch_W": 0.15200000000000002,
+      "assumed_efficiency": 0.3,
+      "downstream_W": 0.04560000000000001,
+      "plane": "按 R1 总效率估算的端面",
+      "branches": 1,
+      "ceiling_W": 20,
+      "source_ref": "mot",
+      "route": "六向磁光阱、冷却、占位照明分时",
+      "verify": "各向失谐、偏振、窗后光斑与暗场消光"
+    },
+    {
+      "id": "L01B",
+      "group": "cooling",
+      "use": "再泵",
+      "stage": "装载",
+      "wavelength_nm": 780.2412,
+      "source_W": 0.2,
+      "fraction": 0.24,
+      "branch_W": 0.048,
+      "assumed_efficiency": 0.3,
+      "downstream_W": 0.0144,
+      "plane": "按 R1 总效率估算的端面",
+      "branches": 1,
+      "ceiling_W": 20,
+      "source_ref": "mot",
+      "route": "与 L01A 共源，复泵与占位照明",
+      "verify": "复泵失谐、关闭漏光与成像损失"
+    },
+    {
+      "id": "L02",
+      "group": "gm",
+      "use": "D1灰摩尔塞",
+      "stage": "装载",
+      "wavelength_nm": 794.97885,
+      "source_W": 0.2,
+      "fraction": 1.0,
+      "branch_W": 0.2,
+      "assumed_efficiency": 0.3,
+      "downstream_W": 0.06,
+      "plane": "按 R1 总效率估算的端面",
+      "branches": 1,
+      "ceiling_W": 4,
+      "source_ref": "gm",
+      "route": "六向 D1 双频灰摩尔塞",
+      "verify": "频差、光强、负载率及残温"
+    },
+    {
+      "id": "L03A",
+      "group": "raman",
+      "use": "Raman频对A",
+      "stage": "预留",
+      "wavelength_nm": 796.14,
+      "source_W": 1.0,
+      "fraction": 0.5,
+      "branch_W": 0.5,
+      "assumed_efficiency": 0.3,
+      "downstream_W": 0.15,
+      "plane": "按 R1 总效率估算的端面",
+      "branches": 1,
+      "ceiling_W": 4,
+      "source_ref": "raman",
+      "route": "上方近轴双频 A、B 角差 0.01 rad",
+      "verify": "相位、场内 Rabi、差分光移和偏置方向"
+    },
+    {
+      "id": "L03B",
+      "group": "raman",
+      "use": "Raman频对B",
+      "stage": "预留",
+      "wavelength_nm": 796.14,
+      "source_W": 1.0,
+      "fraction": 0.5,
+      "branch_W": 0.5,
+      "assumed_efficiency": 0.3,
+      "downstream_W": 0.15,
+      "plane": "按 R1 总效率估算的端面",
+      "branches": 1,
+      "ceiling_W": 4,
+      "source_ref": "raman",
+      "route": "与 L03A 共源，频差约 6.835 GHz",
+      "verify": "频差随偏置和光移修调，验证局域寻址"
+    },
+    {
+      "id": "L04A",
+      "group": "tweezers",
+      "use": "静态光镊",
+      "stage": "装载及保持",
+      "wavelength_nm": 852,
+      "source_W": 12.0,
+      "fraction": 0.9292035398230089,
+      "branch_W": 11.150442477876107,
+      "assumed_efficiency": 0.18,
+      "downstream_W": 2.007079646017699,
+      "plane": "阱面预算，含裕量和未用功率",
+      "branches": 756,
+      "ceiling_W": 30,
+      "source_ref": "trap",
+      "route": "SLM 预算 576+180 位，分时",
+      "verify": "静态图、临时落点、零级、最弱阱和全场热漂"
+    },
+    {
+      "id": "L04B",
+      "group": "tweezers",
+      "use": "动态光镊",
+      "stage": "重排",
+      "wavelength_nm": 852,
+      "source_W": 12.0,
+      "fraction": 0.07079646017699115,
+      "branch_W": 0.8495575221238938,
+      "assumed_efficiency": 0.25,
+      "downstream_W": 0.21238938053097345,
+      "plane": "阱面预算，含裕量和未用功率",
+      "branches": 80,
+      "ceiling_W": 30,
+      "source_ref": "trap",
+      "route": "80 束独立双轴 AOD，合束后进入物镜",
+      "verify": "各轴效率、交接、全场重叠与最差偏转角"
+    },
+    {
+      "id": "L05",
+      "group": "blue",
+      "use": "里德堡蓝光",
+      "stage": "主动纠错预留",
+      "wavelength_nm": 420,
+      "source_W": 0.4000000000000001,
+      "fraction": 1.0,
+      "branch_W": 0.4000000000000001,
+      "assumed_efficiency": 0.6,
+      "downstream_W": 0.24000000000000005,
+      "plane": "仅图案后，未扣后级光路",
+      "branches": 24,
+      "ceiling_W": 5,
+      "source_ref": "blue",
+      "route": "24 路 AOM，东南 Z1 侧向通道预留",
+      "verify": "3 µm 半径、670 MHz 耦合、复包络、同视线选址"
+    },
+    {
+      "id": "L06",
+      "group": "ir",
+      "use": "里德堡红外",
+      "stage": "主动纠错预留",
+      "wavelength_nm": 1015,
+      "source_W": 10.448979591836734,
+      "fraction": 1.0,
+      "branch_W": 10.448979591836734,
+      "assumed_efficiency": 0.6,
+      "downstream_W": 6.2693877551020405,
+      "plane": "仅图案后，未扣后级光路",
+      "branches": 24,
+      "ceiling_W": 100,
+      "source_ref": "ir",
+      "route": "24 个稳态光斑，西北 Z2 对射预留",
+      "verify": "4 µm 半径、460 MHz 耦合，轴向模型改侧向须重算"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "chem": {
+      "active": null,
+      "mapping": "jw",
+      "orbitals": "canonical"
+    },
+    "hw": {
+      "profile": "fast"
+    },
+    "method": {
+      "allocation": "weighted",
+      "ansatz": "pair",
+      "exact": false,
+      "final": 1000000,
+      "grouped": true,
+      "ideal": false,
+      "mode": "detect",
+      "optimizer": "rotosolve",
+      "orbitals": true,
+      "sweeps": 3,
+      "train": 600000
+    }
+  },
+  "f": 0.9624220238826513,
+  "mae": 2.126636633879997,
+  "ready": 0.7177888506848278,
+  "score": 3.75779761173487,
+  "tag": "d04",
+  "time_s": 8613654.977058414
+}

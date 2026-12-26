@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "mode": "batch",
+  "mot": {
+    "beam_radius_m": 0.007,
+    "gradient_T_m": 0.12,
+    "detuning_Hz": -14500000.0,
+    "s_per_beam": 1.2,
+    "beta_m3_s": 1e-16,
+    "mot_s": 0.5
+  },
+  "gm": {
+    "load_s": 0.2,
+    "detuning_Hz": 24000000,
+    "damping_s_inv": 2000,
+    "scatter_s_inv": 1000000,
+    "collision_m3_s": 1e-16
+  },
+  "pgc": {
+    "pgc_s": 0.02,
+    "damping_s_inv": 500,
+    "scatter_s_inv": 50000,
+    "collision_m3_s": 1e-16
+  },
+  "local": {
+    "bias": 0.00137,
+    "detuning": 550000000000.0,
+    "rabi": 1000000.0,
+    "cycles": 40,
+    "selective": 125000,
+    "pump": 6e-06,
+    "pump_sat": 0.25,
+    "probe_sat": 0.14,
+    "probe_hz": -2000000.0
+  },
+  "cz": {
+    "blue_hz": 670000000,
+    "ir_hz": 460000000,
+    "red_hz": 7800000000,
+    "split_hz": 38500000,
+    "blockade_hz": 950000000,
+    "spacing_m": 1.73e-06,
+    "sech_exponent": 0.3,
+    "fit_steps": 128,
+    "test_steps": 256
+  },
+  "pulse": {
+    "control": [
+      152.23929582394948,
+      0.9897715388638265,
+      0.5377126741970235,
+      0.4139261380984728,
+      1.0543878686691763,
+      0.5856891113142848
+    ],
+    "z_rad": 2.088524545099447,
+    "start_z_rad": 1.1943322892468227
+  },
+  "field_reference_T": 0.00137,
+  "sequence": {
+    "target_rows": 6,
+    "target_cols": 8,
+    "pitch_m": 5e-06,
+    "gate_y_m": 7e-05,
+    "read_y_m": -7e-05,
+    "step_m": 1e-05,
+    "step_s": 0.00014,
+    "gate_move_s": 0.0004,
+    "memory_s": 0.015
+  },
+  "numerics": {
+    "occupancy_max": 24,
+    "pair_samples": 16384,
+    "time_bins": 160,
+    "mot_steps": 1800,
+    "max_step_rad": 0.08,
+    "trials": 16384,
+    "windows": 16,
+    "arrays_per_seed": 512,
+    "transport_per_seed": 2048,
+    "gate_pairs_per_seed": 128
+  },
+  "baseline": {
+    "side": 8,
+    "detectors": 1,
+    "presence_us": 120,
+    "read_us": 120
+  }
+}

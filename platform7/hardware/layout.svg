@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 806" width="1100" height="806">
+  <title>⁸⁷Rb 中性原子 VQE 六位焦平面与时序</title>
+  <desc>fast 与 compact 布局。装载和执行阶段分时显示，分别以各自横轴为 y=0。14 个供给阱中选 6 个重排到双功能读写阱。两条 CZ 路线分别画出近邻和跨位搬运。</desc>
+  <defs>
+    <style>
+      text {font-family:"Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif; font-size:15px; fill:#142e43}
+      .title {font-size:25px;font-weight:bold} .label {font-size:18px;font-weight:bold}
+      .small {font-size:14px;fill:#39546a} .accent {font-size:15px;fill:#a63a19}
+      .site {fill:#006b65;stroke:#fff;stroke-width:2}
+      .light {fill:none;stroke:#9ac5eb;stroke-width:1.8;stroke-dasharray:6 6}
+      .grid {fill:none;stroke:#b7c6cf;stroke-width:1}
+      .path {fill:none;stroke:#c84a20;stroke-width:3;stroke-linecap:round}
+    </style>
+    <g id="pair"><rect x="-20" y="-12" width="40" height="24" rx="12" fill="#f8e2cf"/>
+      <circle cx="-7.785" r="5" fill="#c84a20"/><circle cx="7.785" r="5" fill="#c84a20"/></g>
+    <circle id="donor" r="7" fill="#84aaca" stroke="#3b6587" stroke-width="1.8"/>
+    <path id="blue" class="light" d="M0,620 V298 l-5,9 m5,-9 l5,9"/>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto">
+      <path d="M0 0 L12 5 L0 10Z" fill="#c84a20"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="806" fill="#fff"/>
+  <rect x="24" y="75" width="1052" height="121" rx="13" fill="#eff4f8"/>
+  <rect x="24" y="210" width="1052" height="451" rx="13" fill="#f6f9fb"/>
+  <text x="42" y="44" class="title">⁸⁷Rb 中性原子 VQE　六位焦平面</text>
+  <text x="1054" y="44" text-anchor="end" class="small">Rb-C1　/　fast · compact　/　局部坐标，单位 µm</text>
+  <text x="44" y="106" class="label">A　装载与筛选</text>
+  <text x="1054" y="106" text-anchor="end">14 个 852 nm 供给阱　·　间距 7　·　同排占位成像</text>
+  <path class="grid" d="M106 135H994"/>
+  <g transform="translate(140.5 135)">
+    <use xlink:href="#donor"/><use xlink:href="#donor" x="63"/><use xlink:href="#donor" x="126"/><use xlink:href="#donor" x="189"/>
+    <use xlink:href="#donor" x="252"/><use xlink:href="#donor" x="315"/><use xlink:href="#donor" x="378"/><use xlink:href="#donor" x="441"/>
+    <use xlink:href="#donor" x="504"/><use xlink:href="#donor" x="567"/><use xlink:href="#donor" x="630"/><use xlink:href="#donor" x="693"/>
+    <use xlink:href="#donor" x="756"/><use xlink:href="#donor" x="819"/>
+  </g>
+  <text x="140" y="173" text-anchor="middle" class="small">−45.5</text>
+  <text x="550" y="173" text-anchor="middle">按 x 递增选取 6 个亮点　→　关闭其余阱　→　并行重排</text>
+  <text x="960" y="173" text-anchor="middle" class="small">+45.5</text>
+  <text x="44" y="244" class="label">B　存储、移动与读出</text>
+  <text x="1054" y="244" text-anchor="end">绿色为存储兼相机读出位　·　橙色为 CZ 工位　·　浅蓝为 420 nm 轴线</text>
+  <path class="grid" d="M106 335H994 M106 587H994 M106 335V587"/>
+  <text x="54" y="340" class="small">y = 0</text><text x="48" y="592" class="small">−28</text>
+  <g><use xlink:href="#blue" x="262"/><use xlink:href="#blue" x="406"/><use xlink:href="#blue" x="550"/><use xlink:href="#blue" x="694"/><use xlink:href="#blue" x="838"/></g>
+  <g transform="translate(0 335)">
+    <use xlink:href="#pair" x="262"/><use xlink:href="#pair" x="406"/><use xlink:href="#pair" x="550"/><use xlink:href="#pair" x="694"/><use xlink:href="#pair" x="838"/>
+    <circle class="site" cx="190" r="11"/><circle class="site" cx="334" r="11"/><circle class="site" cx="478" r="11"/>
+    <circle class="site" cx="622" r="11"/><circle class="site" cx="766" r="11"/><circle class="site" cx="910" r="11"/>
+  </g>
+  <g transform="translate(0 587)">
+    <use xlink:href="#pair" x="262"/><use xlink:href="#pair" x="406"/><use xlink:href="#pair" x="550"/><use xlink:href="#pair" x="694"/><use xlink:href="#pair" x="838"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="190" y="301">q4</text><text x="334" y="301">q1</text><text x="478" y="301">q0</text>
+    <text x="622" y="301">q2</text><text x="766" y="301">q3</text><text x="910" y="301">q5</text>
+    <text x="190" y="369">−40</text><text x="334" y="369">−24</text><text x="470" y="369">−8</text>
+    <text x="622" y="369">8</text><text x="768" y="369">24</text><text x="910" y="369">40</text>
+  </g>
+  <path class="path" marker-end="url(#arrow)" d="M347 335H390"/>
+  <path class="path" marker-end="url(#arrow)" d="M465 335H422"/>
+  <path class="path" marker-end="url(#arrow)" d="M481 348L539 575"/>
+  <path class="path" marker-end="url(#arrow)" d="M757 347L569 574"/>
+  <rect x="127" y="397" width="278" height="107" rx="9" fill="#fff" stroke="#dce4e9"/>
+  <text x="145" y="427" class="accent">近邻　q1 ↔ q0</text>
+  <text x="145" y="456">同排靠拢，间隔 1.73</text>
+  <text x="145" y="483" class="small">去程 110 µs，返程同路</text>
+  <rect x="755" y="397" width="273" height="107" rx="9" fill="#fff" stroke="#dce4e9"/>
+  <text x="773" y="427" class="accent">跨位　q0 ↔ q3</text>
+  <text x="773" y="456">中心 (0, −28)，避开 q2</text>
+  <text x="773" y="483" class="small">去程 400 µs，返程同路</text>
+  <text x="44" y="643" class="small">两例在不同时间执行。1015 nm 沿 −z 入射，每次仅点亮一个双阱。位点符号放大，A 与 B 分时显示。</text>
+  <path d="M875 632H1019M875 627V637M1019 627V637" stroke="#142e43" stroke-width="2"/>
+  <text x="947" y="619" class="small" text-anchor="middle">16 µm</text>
+  <text x="44" y="701" class="label">C　一次宣告后的时序</text>
+  <text x="44" y="735">初始化 566 µs　→　局部旋转与逐对 CZ（移入、152 ns 门、全局回波、移回、全局回波）　→　闭合相位帧</text>
+  <text x="44" y="771" class="small">随后并行变基与双臂成像。每个新副本都要复位并重新装载。上图为设计约束与控制时序示意，非加工图。</text>
+</svg>

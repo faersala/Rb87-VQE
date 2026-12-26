@@ -1,0 +1,131 @@
+{
+  "retrieved_utc": "2026-12-25",
+  "sources": {
+    "trap": {
+      "product": "PreciLasers FL-SF 841–880 nm",
+      "url": "https://www.precilasers.com/page-60-104.html",
+      "locator": "主要参数，841–880 nm 列。852 nm 列为常用波长，30 W 为可选功率档，空间准直、水冷。",
+      "sha256": "13212afac175e6f1ad22e49ad24c5dac1bf44abd5850044560693013c54bd057"
+    },
+    "trap_alt": {
+      "product": "PreciLasers FL-SF 811–880 nm",
+      "url": "https://www.precilasers.com/page-50-81.html",
+      "locator": "另一产品页只列至 15 W，不能把所有 852 nm 系列都视为 30 W。",
+      "sha256": "3be12fc60c0b35993fda44178640eaedcf42a176fa51c4f5aa8ed5187510a31b"
+    },
+    "blue": {
+      "product": "TOPTICA ALS-SFG",
+      "url": "https://www.toptica.com/downloads/pif/product-info_TOPTICA_ALS-SFG_en.pdf",
+      "locator": "p.2 Example of frequency converted systems，420 nm 最大输出 5 W。",
+      "sha256": "7136c6255d1f7d88b48142b28778884774e2da1add5d3ad108661f2db8d9f1b9"
+    },
+    "ir": {
+      "product": "PreciLasers FL-SF-X-Y-CW",
+      "url": "https://www.precilasers.com/page-53-85.html",
+      "locator": "主要参数，1014–1020 nm 列 2/10/30/50/100 W，空间准直，超过 20 W 水冷。",
+      "sha256": "d73c580d1345ced2e2f2a68911227bc72da1fc6cc94e6efdc0514442cf578dfc"
+    },
+    "mot": {
+      "product": "PreciLasers FL-SF-780-X-CW",
+      "url": "https://www.precilasers.com/page-59-99.html",
+      "locator": "主要参数，780.24 nm 连续，至 20 W 档。",
+      "sha256": "2a65bd6c253a4ecd95ed0b4b572f0a33e33964d6949a86a3631ccd3f941e4bce"
+    },
+    "gm": {
+      "product": "PreciLasers FL-SF-795-X-CW",
+      "url": "https://www.precilasers.com/page-59-100.html",
+      "locator": "主要参数，795 nm 连续，至 4 W 档。",
+      "sha256": "9dc078a71717bd7d488a9ce666943c0711a88392db1835e618879c080ee45f38"
+    },
+    "raman": {
+      "product": "PreciLasers FL-SF 765–798 nm",
+      "url": "https://www.precilasers.com/page-49-78.html",
+      "locator": "主要参数，785–798 nm 列，4 W 档，796.14 nm 需定中心。",
+      "sha256": "720c456e6dd1442182576ecd6d27b00c875d3f9543ee58085fc1063a81e49707"
+    },
+    "objective": {
+      "product": "Navitar Special Optics",
+      "url": "https://www.navitar.com/-/media/project/oneweb/oneweb/navitar/brochures/special-optics-catalog.pdf?la=en&revision=574e19bf-1749-4d14-b343-35620aa99cf9",
+      "locator": "PDF p.10 Quantum Physics 表，54-18-12@532–1064 nm 0.60/820 µm，54-40-25 同波段 0.80/100 µm，特定窗口。",
+      "sha256": "6011b401b5341dde64fcf0ce48b20117d8e31362401effa9d58575783ad0baf0"
+    },
+    "camera": {
+      "product": "Hamamatsu ORCA-Quest 2 C15550-22UP",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/sys/SCAS0166E_C15550-22UP.pdf",
+      "locator": "规格和光谱响应，4096×2304、4.6 µm、0.43/0.30 e⁻ rms，峰值 QE 85%，780 nm 另读曲线。",
+      "sha256": "8497f943da734aada53176b895449849de0e4f1ec904bfb32d2fa7afe7075240"
+    },
+    "timing": {
+      "product": "Hamamatsu C15550-22UP Instruction Manual",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/static/sys/en/manual/C15550-22UP_IM_En.pdf",
+      "locator": "§11-1-4 (1)(3)，CoaXPress Area 全局复位触发，7.2/33.9 µs 每行，最短 7.2/67.8 µs；§11-1-6-2 触发时序。",
+      "sha256": "5417560f644925ff2f1217b5b4e34f08e47301f968660dc443b0569ec87d1b4c"
+    },
+    "slm": {
+      "product": "Hamamatsu X15213-12L",
+      "url": "https://lcos-slm.hamamatsu.com/us/en/lcos-slm/high_power_laser_type/X15213-12L.html",
+      "locator": "850–1000 nm，1272×1024、12.5 µm、DVI 60 Hz。940 nm 的效率和响应不转用。",
+      "sha256": "2ccd047fb935499baed3e911b585a24fa03565a46cd8ff828262a3688957fe4f"
+    },
+    "slm_power": {
+      "product": "Hamamatsu X15213 系列",
+      "url": "https://lcos-slm.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/lpd/x15213_E.pdf",
+      "locator": "p.6，-12L/-12R 水冷建议平均功率不超过 100 W，不能推导局部损伤阈值。",
+      "sha256": "04859f9fadc42b78bf1e9a4ebb54f4c2eb4205424b5f2b61086b9905ea7eb7e3"
+    },
+    "aod": {
+      "product": "Gooch & Housego AODF 3085 和 AOM",
+      "url": "https://cdn.sanity.io/files/8jt7x1sz/production/6bf39ae831ec95b1a84d7ef9579a849bb6a7c18c.pdf",
+      "locator": "pp.3,5，AODF 3085 633–1064 nm，15 mm，65–105 MHz，0.705 mm/µs；两款 AOM 113、153 ns/mm。",
+      "sha256": "443b9ecac821d72dc36786cc4c1828c90a3af60e6d78a292ce09d08fe18e29ff"
+    },
+    "awg": {
+      "product": "Spectrum M4i.6622-x8",
+      "url": "https://spectrum-instrumentation.com/dl/m4i66_datasheet_english.pdf",
+      "locator": "pp.1,6，4 路 625 MS/s、200 MHz，16 bit；不可把 DDS 音数作独立路数。 同表 M4i.6631-x8 两路 1.25 GS/s，400 MHz 取无滤波小信号档。 Star-Hub 每组至多 8 张同型卡。外部参考时钟为 10 MHz 至 1.25 GHz，正弦输入 1–3 Vpp。",
+      "sha256": "03297e5240227cb89993a5ac91ec2df40696c29a906b6fa0d2c20b1cbdd0e6a9"
+    },
+    "eom": {
+      "product": "Conoptics pulse selection",
+      "url": "https://www.conoptics.com/pulse-selection-systems/",
+      "locator": "脉冲选择系统 8 ns 上升/下降，18 ns 最短脉冲，不保证任意复包络。",
+      "sha256": "70b710e3f081693f553a821aeb2c2b6271db62925cca3ac11d1350c014df231b"
+    },
+    "coils": {
+      "product": "ELS FAST-Bi-1K5",
+      "url": "https://www.els-instruments.com/product/fast-bi-1k5/",
+      "locator": "Technical specifications，5 个型号的电流、电压与输出功率对应列，单机上限。",
+      "sha256": "25036e0b7742ef8280659db120e28762014e1c4d1d96a34c6005a98a360cb309"
+    },
+    "pump": {
+      "product": "Gamma Vacuum TiTan",
+      "url": "https://cdn.shopify.com/s/files/1/0979/7147/0658/files/ION_pumps_brochure.pdf?v=1776872775",
+      "locator": "p.4，75S 40–75 L/s，1200LX 960–1200 L/s，后者 DN150/200。",
+      "sha256": "096edbddcb2daee52f5ae851aa6463206ae5b835b33ae63c183d77f9047900c1"
+    },
+    "blue_aom": {
+      "product": "AA MQ240-B40A0.2-UV",
+      "url": "https://aaoptoelectronic.com/wp-content/uploads/2024/05/MQ240-Ax-xx-%E2%80%93-MQ240-BxAx-xx-d124.pdf",
+      "locator": "p.1，325–425 nm，240±20 MHz，80 µm 下至少 9 ns，110 ns/mm，10 W/mm²。 射频输入 <2.2 W。",
+      "sha256": "1ddbeb7fae6fc41f2efeec0cb00fa0a6190b972ae3111b9bad9aebf7c8d852b1"
+    },
+    "trigger": {
+      "product": "Stanford Research Systems DG645 + Option 01",
+      "url": "https://www.thinksrs.com/downloads/pdfs/catalog/DG645c.pdf",
+      "locator": "Specifications，10 MHz 正弦时基输出 2 Vpp（50 Ω），选件 01 提供 A–H 八路延时输出。",
+      "sha256": "d91db5b26aa928bd12ccade24736b6c94f84819b7b45f008e77a53fbfd6d2fe0"
+    },
+    "clock": {
+      "product": "Stanford Research Systems FS730/1",
+      "url": "https://www.thinksrs.com/downloads/pdfs/catalog/FS730735c.pdf",
+      "locator": "FS730/1 单路 10 MHz 输入七路输出，0 至 +16 dBm 输入，+13 ± 1 dBm 输出（50 Ω）。",
+      "sha256": "7f0e177c57b52bbc86973a2f2ae4e74168446775eba4d362c4b4796b285715a6"
+    },
+    "rf_amp": {
+      "product": "AA AMPB-B-36-10.900",
+      "url": "https://aaoptoelectronic.com/wp-content/uploads/2024/03/AMPB-B-30-34-36-10-900-d024.pdf",
+      "locator": "p.1，10–900 MHz，1 dB 压缩点至少 36 dBm，24 V / 560 mA。压缩点作为选型边界，不保证无失真。",
+      "sha256": "9f2b83f98ae00a6f0aeb744ab940c6c1f1b920d806768ef515d60bbb74009054"
+    }
+  }
+}

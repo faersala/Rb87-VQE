@@ -1,0 +1,125 @@
+{
+  "id": "R1",
+  "single_cell": true,
+  "independent_reservoir": false,
+  "vacuum": {
+    "room_K": 300,
+    "Rb_fraction": 0.99,
+    "inlet_diameter_m": 0.00012328828005937954,
+    "pump_m3_s": 0.0019,
+    "H2_load_Pa_m3_s": 3e-10,
+    "H2_loss_m2": 3e-18,
+    "Rb_loss_m2": 3e-17,
+    "H2_pump_m3_s": 0.01
+  },
+  "nominal_pump_m3_s": 0.07,
+  "optics": {
+    "na": 0.65,
+    "trap_m": 8.52e-07,
+    "slm_pass_nm": [
+      800,
+      900
+    ],
+    "aod_pass_nm": [
+      830,
+      870
+    ],
+    "trap_W": 2.0,
+    "static_share": 0.87,
+    "static_efficiency": 0.18,
+    "mobile_efficiency": 0.25,
+    "trap_margin": 1.5,
+    "top_pass_nm": [
+      [
+        775,
+        800
+      ],
+      [
+        1005,
+        1025
+      ]
+    ],
+    "bottom_pass_nm": [
+      [
+        415,
+        425
+      ],
+      [
+        775,
+        800
+      ],
+      [
+        840,
+        865
+      ]
+    ],
+    "camera_count": 2,
+    "pixel_m": 6.5e-06,
+    "magnification": 13,
+    "roi_side": 416,
+    "read_pixel_rate_s": 600000000.0
+  },
+  "lasers_nm": {
+    "cooling": 780.2412,
+    "gm": 794.97885,
+    "raman": 796.14,
+    "tweezers": 852,
+    "blue": 420,
+    "ir": 1015
+  },
+  "coils": {
+    "bias_max_A": 5,
+    "mot_max_A": 22,
+    "bias_copper_mm2": 1.4,
+    "mot_copper_mm2": 1.7,
+    "max_mot_duty": 0.72,
+    "max_avg_W": 170
+  },
+  "trap": {
+    "radial_Hz": 80000,
+    "axial_Hz": 20000,
+    "shift_Hz_K": 32800000000.0
+  },
+  "transport": {
+    "registration_sigma_m": 2e-08,
+    "moving_power_relative_rms": 0.02,
+    "handoff_fraction_each": 0.15
+  },
+  "detector": {
+    "transmission": 0.52,
+    "qe": 0.8,
+    "noise": 0.35,
+    "background": 80,
+    "controller": 0.0003
+  },
+  "calibrated_targets": {
+    "field_rms": 2e-07,
+    "fractional_rabi": 0.015,
+    "phase": 0.002,
+    "dls_hz": 1800,
+    "doppler_angle": 0.01,
+    "rise_s": 1e-08,
+    "echo_t2_s": 1.0,
+    "ramsey_dark_s": 4.7e-06,
+    "ramsey_blue_s": 3.8e-06,
+    "ramsey_ir_s": 2.8e-06
+  },
+  "limits": {
+    "lanes": 2,
+    "parking_traps": 4,
+    "fold_diagnostic_s": 0.020,
+    "site_capacity": 100,
+    "scan_radius_m": 9.5e-05,
+    "exposure_s": [
+      5e-05,
+      0.00016
+    ],
+    "rabi_hz": 1000000.0,
+    "blue_hz": 670000000.0,
+    "ir_hz": 460000000.0,
+    "max_depth_K": 0.0005,
+    "field_T": 0.002,
+    "minimum_pitch_m": 4.5e-06,
+    "feedback_s": 0.00028
+  }
+}
